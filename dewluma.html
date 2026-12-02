@@ -47,8 +47,8 @@ does not delete. The app is provided by yzyy, an individual developer based in S
   <li>Apart from those values, what you put in the app can leave your device only through Android
       backup, device-to-device transfer, or an export you start yourself (see
       <a href="#leaves">When that data leaves your device</a>).</li>
-  <li>The app sends fixed usage events to Google Analytics for Firebase and crash reports to
-      Firebase Crashlytics. They never contain which habit you did, how you felt, or anything you
+  <li>The app sends fixed usage events to Google Analytics for Firebase, and crash reports and
+      reports of errors it recovers from to Firebase Crashlytics. They never contain which habit you did, how you felt, or anything you
       wrote (see <a href="#analytics">Analytics</a> and <a href="#crashes">Crash reports</a>).</li>
   <li>The app may download new postcard stories as static files from our content host,
       Cloudflare (see <a href="#stories">Story downloads</a>).</li>
@@ -167,6 +167,12 @@ may be kept longer.</p>
 <p>If the app crashes, Firebase Crashlytics sends a crash report: stack traces, device model, OS
 version, app version and the time of a crash, with a random Crashlytics installation ID. They
 contain no habit content. Crashlytics keeps crash data for 90 days.</p>
+<p>The app also reports some errors it recovers from without crashing (for example a failed data
+export, a reminder that could not be scheduled, or a purchase update that could not be saved).
+Such a report contains only a fixed label for where the error happened, the names of the error
+types, and the stack trace, with the same device and app details and installation ID as a crash
+report. It never contains the error's message, file names, or anything you entered in the
+app. Only release builds of the app send these reports; development builds never do.</p>
 
 <h2 id="purchases">Purchases (Google Play Billing)</h2>
 <p>Google processes payments. The app stores the purchase token and product on this device, in a
