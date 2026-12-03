@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <title>Privacy Policy — Dewluma: Habit Tracker Pet</title>
 <h1>Privacy Policy — Dewluma: Habit Tracker Pet (formerly Dewluma: Glow Pet &amp; Habits)</h1>
-<p>Effective date: December 3, 2026</p>
+<p>Effective date: December 4, 2026</p>
 
 <h2>Which app and developer this policy covers</h2>
 <p>This privacy policy applies to the following Android application and its
@@ -45,7 +45,7 @@ does not delete. The app is provided by yzyy, an individual developer based in S
       trait of a postcard answer, and daily counts of completions), never names, notes, which habit
       or your mood. The developer has no server that receives your data.</li>
   <li>Apart from those values, what you put in the app can leave your device only through Android
-      backup, device-to-device transfer, or an export you start yourself (see
+      backup, device-to-device transfer, or an export or keepsake card share you start yourself (see
       <a href="#leaves">When that data leaves your device</a>).</li>
   <li>The app sends fixed usage events to Google Analytics for Firebase, and crash reports and
       reports of errors it recovers from to Firebase Crashlytics. They never contain which habit you did, how you felt, or anything you
@@ -73,7 +73,7 @@ usually check in. They are put together on your device from what you've already 
 Nothing is sent anywhere, and the app keeps no extra record of it.</p>
 
 <h2 id="leaves">When that data leaves your device</h2>
-<p>Apart from the fixed Analytics values, there are three ways the data above can leave your
+<p>Apart from the fixed Analytics values, there are four ways the data above can leave your
 device:</p>
 <ol>
   <li><strong>Android backup:</strong> if backup is on in your phone's settings, Android includes
@@ -85,6 +85,9 @@ device:</p>
   <li><strong>Export:</strong> if you tap <em>Export my data</em>, the app creates a file and hands
       it to the app you choose (for example email or a file manager). What happens to it next is up
       to you and that app.</li>
+  <li><strong>Keepsake card:</strong> if you tap <em>Share</em> on a keepsake card, the app creates a
+      picture showing your pet's name and its day count and hands it to the app you choose. What
+      happens to it next is up to you and that app.</li>
 </ol>
 <p>The backup and the transfer include your progress, your settings and the record of which
 story files the app has accepted. They never include your purchase records (see
@@ -127,8 +130,7 @@ no free text:</p>
   <li><code>outing_started</code>: stage (larva, cocoon, moth)</li>
   <li><code>outing_reward_granted</code>: stage (larva, cocoon, moth)</li>
   <li><code>postcard_opened</code> (no values)</li>
-  <li><code>decor_pack_viewed</code>: pack id (decor_moonlit_pond, decor_lantern_market,
-      decor_bundle_two)</li>
+  <li><code>decor_pack_viewed</code>: pack id (decor_moonlit_pond, decor_lantern_market)</li>
   <li><code>purchase_result</code>: product id (decor_moonlit_pond, decor_lantern_market,
       decor_bundle_two, decor_all_forever), and purchase result (granted, pending, cancelled,
       failed, already_owned)</li>
@@ -164,7 +166,7 @@ provider under the <a href="https://policies.google.com/privacy">Google Privacy 
 may be kept longer.</p>
 
 <h2 id="crashes">Crash reports (Firebase Crashlytics, Google)</h2>
-<p>If the app crashes, Firebase Crashlytics sends a crash report: stack traces, device model, OS
+<p>If the app crashes, Firebase Crashlytics sends a crash report: stack traces and the error message, device model, OS
 version, app version and the time of a crash, with a random Crashlytics installation ID. They
 contain no habit content. A crash report may include the app's most recent usage events, which
 are the same fixed events listed under Analytics. Crashlytics keeps crash data for 90 days.</p>
@@ -201,7 +203,7 @@ of the last one it counted, and when it last asked; this record is not backed up
 does not bring the card back sooner.</p>
 
 <h2 id="delete">Deleting your data</h2>
-<p><em>Delete all data</em> (Settings) removes your pet, habits, history, postcards, settings and
+<p><em>Delete all data</em> (Settings) removes your pet, habits, history, postcards, settings (except the app language) and
 reminders from this device, including your check-ins, moods, notes, answers, decorations and acorns, and the
 usage counts waiting to be sent. Your Play purchase record and the shared story files are kept so
 you can restore purchases and keep reading. It also resets the Google Analytics app-instance ID, so new
@@ -222,7 +224,7 @@ Uninstalling the app deletes everything it stored on the device.</p>
 <p>The app requests: <em>notifications</em> (the one optional daily reminder),
 <em>run at startup</em> (to restore that reminder after the phone restarts),
 <em>internet</em> and <em>network state</em> (story downloads, Analytics, Crashlytics and Google
-Play), <em>Google Play billing</em> (purchases), <em>wake lock</em> (background tasks scheduled by
+Play), <em>Google Play billing</em> (purchases), <em>wake lock</em> (Google Analytics, and background tasks scheduled by
 Android's WorkManager) and the Google Play <em>install referrer</em> service (used by Google
 Analytics). It does not request location, camera, microphone, contacts, photos, or the advertising
 ID.</p>
