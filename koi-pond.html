@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <title>Privacy Policy — One Pond: Koi Garden (一方池)</title>
 <h1>Privacy Policy — One Pond: Koi Garden (一方池)</h1>
-<p>Last updated: December 8, 2026</p>
+<p>Last updated: December 9, 2026</p>
 
 <h2>Which app and developer this policy covers</h2>
 <p>This privacy policy applies to the following Android application and its
@@ -25,28 +25,74 @@ The app is provided by yzyy, an individual developer based in Singapore ("we", "
 
 <h2>Summary</h2>
 <ul>
-  <li><strong>The app collects no data.</strong> It contains no analytics, no crash
-      reporting and no advertising SDK, and it sends nothing about you or your pond to us
-      or to anyone else.</li>
-  <li><strong>The app does not use the network.</strong> It does not request the internet
-      permission and has no server of its own.</li>
+  <li><strong>Pseudonymous usage statistics, which you can turn off.</strong> The app sends
+      a small set of in-app events (for example "opened the app" or "fed a fish by hand")
+      to <strong>Google Analytics for Firebase</strong>, so we can see which parts of the
+      pond people use. Each event carries only fixed labels, never your fish's names or any
+      text you type. Turn it off any time in the app's settings (<em>分析数据</em>);
+      see <a href="#analytics">Usage statistics</a>.</li>
+  <li><strong>No crash reporting and no advertising SDK.</strong> Crashes are seen only in
+      the anonymous statistics Google Play gives every developer.</li>
   <li><strong>No account and no sign-in.</strong> We never ask for your name, email
       or phone number.</li>
   <li><strong>No ads, no purchases and no tracking across apps.</strong> The app does not
       use or collect an advertising ID.</li>
   <li><strong>No location, camera, microphone, contacts or storage permission.</strong>
-      The app requests only <em>vibrate</em> (short haptic pulses when you feed the fish;
-      they follow your phone's touch-feedback setting).</li>
+      Besides the network access the usage statistics need, the app requests only
+      <em>vibrate</em> (short haptic pulses when you feed the fish; they follow your
+      phone's touch-feedback setting).</li>
 </ul>
 
 <h2>What is stored on your phone</h2>
 <p>The app keeps your pond in its own private storage on your device: the pond's random
 seed, your fish (their variety, size, growth and the names you give them), a few dated
-backup copies of that save, and a flag that the first-launch screen has been shown. The
-app reads two system settings on the device (whether touch feedback and animations are
-on) to match your phone; it does not store or send them. None of this leaves your phone,
-and we never receive it. The app's data is excluded from Android's automatic cloud backup.
-Uninstalling the app deletes all of it.</p>
+backup copies of that save, a flag that the first-launch screen has been shown, your
+usage-statistics choice, and the date you first opened the app (used only to count study
+days, below). The app reads two system settings on the device (whether touch feedback and
+animations are on) to match your phone; it does not store or send them. None of this
+leaves your phone, and we never receive it: the usage statistics described below are
+separate events, not your save. The app's data is excluded from Android's automatic cloud
+backup. Uninstalling the app deletes all of it.</p>
+
+<h2 id="analytics">Usage statistics (on by default, you can turn them off)</h2>
+<p>The app sends pseudonymous usage statistics through <strong>Google Analytics for
+Firebase</strong>, a service run by Google. They are on unless you turn them off in the
+app's settings (<em>分析数据</em>); turning them off stops collection on your device
+straight away, and it stays off after the app restarts. While the app is recovering a
+damaged save, it sends nothing at all.</p>
+<p><strong>What is sent:</strong> opening the app (cold start or return after a while, and
+the pond's age in a range such as "day 4–7"), the first-minute steps (pond shown, first
+hand-feed, a name given or skipped, first close-up), feeding (scattered or by hand, and
+whether a fish ate), opening a close-up or the day-1 comparison, seeing a growth change,
+spawning and moving young fish (how many, in a range), taking a photo, seeing the
+expansion offer and the result of a purchase, save events (a save that could not be
+written or was restored from a backup), and changing a setting. Each event carries only a
+few fixed labels from a closed list. It <strong>never</strong> carries your fish's
+names, any text you type, or any time or date of its own. Google Analytics also records,
+as it does in every app that uses it, a random <strong>app instance ID</strong> created
+for this install, the time it received each event, your app version and basic device
+information (model, Android version, language, and country or region derived from your
+network; Google Analytics does not store the IP address itself). It also records a few
+events of its own, such as the first open of the app and the start of a session.</p>
+<p><strong>What is not sent:</strong> your name, email, phone number, precise location,
+advertising ID, your pond save or your fish's names. Advertising features, ad
+personalisation and automatic screen reporting are switched off, and the data is not used
+for ads.</p>
+<p><strong>Study builds:</strong> if you take part in a short study (see Test programmes),
+the study build also attaches your study code (such as S01) and, on "app opened", how many
+days have passed since you first opened the app (day 0 to day 7, then "8 or more"). We
+export these events to a spreadsheet on our own computer and delete that export 90 days
+after the study ends.</p>
+<p><strong>Purpose, retention and deletion:</strong> we use the statistics only to
+understand and improve the app (for example, whether new players manage to feed a fish in
+the first minute, and whether people come back). Statistics are pseudonymous: we see
+totals and trends, not who you are. Data is sent encrypted (HTTPS). Google processes it
+for us as a service provider under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.
+Google Analytics keeps event data for up to 14 months and then deletes it. To ask us to
+delete statistics already collected from your install, email us; because they are
+pseudonymous, we will tell you how to find the identifier we need.</p>
 
 <h2>Test programmes</h2>
 <p>Before public release the app is offered through Google Play test tracks. To join one,
@@ -59,22 +105,25 @@ can leave a test at any time from the app's Google Play page, and ask us to remo
 email by writing to the address below.</p>
 
 <h2>Who the data is shared with</h2>
-<p>Nobody. The app does not collect data, so there is nothing to sell or share.</p>
+<p>We do not sell data and do not share it with anyone for their own use. Usage
+statistics are processed by Google (Google Analytics for Firebase) on our behalf, as
+described above, unless you turned them off. Otherwise the app sends nothing.</p>
 
 <h2>Children</h2>
 <p>This app is not directed to children. It is intended for teenagers and adults
 (13 and over) and is not part of Google Play's Designed for Families programme.
-It does not collect personal information from anyone, children included.</p>
+It does not knowingly collect personal information from children; usage statistics are
+pseudonymous, carry no names or text, and can be turned off.</p>
 
 <h2>Security</h2>
 <p>Your pond stays in the app's private storage, which other apps on the phone cannot
-read. We hold no server and no database, so there is no account of yours for anyone to
-break into.</p>
+read. Usage statistics are sent over HTTPS. We hold no server and no database of our own,
+so there is no account of yours for anyone to break into.</p>
 
 <h2>Changes to this policy</h2>
-<p>If what the app handles ever changes (for example optional usage statistics or a
-one-time purchase in a later version), this page changes with it before that version is
-released, and the date at the top is updated.</p>
+<p>If what the app handles ever changes (for example a one-time purchase in a later
+version), this page changes with it before that version is released, and the date at the
+top is updated.</p>
 
 <h2>Contact</h2>
 <p>Questions or requests:
@@ -83,7 +132,7 @@ released, and the date at the top is updated.</p>
 <hr>
 
 <h1 id="zh-hans">隐私政策 —— 一方池（One Pond: Koi Garden）</h1>
-<p>最后更新：2026 年 12 月 8 日</p>
+<p>最后更新：2026 年 12 月 9 日</p>
 <h2>本政策涵盖哪一个 app、哪一位开发者</h2>
 <ul>
   <li><strong>App 名称：</strong>一方池（在 Google Play 上的简体中文名称为「一方池」，英文名称为 "One Pond: Koi Garden"，也称 "One Pond"）。本政策涵盖以上任一名称下的本 app。</li>
@@ -92,14 +141,21 @@ released, and the date at the top is updated.</p>
   <li><strong>开发者名称（Google Play 开发者账号）：</strong>yzyy，位于新加坡的个人开发者</li>
   <li><strong>联系邮箱：</strong><a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a></li>
 </ul>
-<p>一方池是一款可离线游玩的单机锦鲤池 app：喂鱼、看它们长大、认识每一条鱼。<strong>本 app 不收集任何数据</strong>：
-没有统计分析、没有崩溃上报、没有广告、没有内购、没有账号，不使用广告 ID，不申请网络权限，也没有自己的服务器，不会把关于你或你的池子的任何信息发送给我们或任何第三方。</p>
-<p><strong>权限：</strong>只有「振动」（喂鱼时的短触感反馈，跟随手机的触感反馈设置）。不申请位置、相机、麦克风、通讯录或存储权限。</p>
-<p><strong>保存在手机上的内容：</strong>池子的随机种子、你的鱼（品种、大小、成长，以及你起的名字）、几份按日期保存的存档备份，以及首次启动画面是否已显示的标记，都只保存在手机上本 app 的私有空间。
-app 会读取手机的两项系统设置（触感反馈、动画是否开启）以配合你的手机，但不保存、不发送。这些内容不会离开你的手机，我们也收不到；本 app 的数据不参与 Android 自动云备份，卸载即全部删除。</p>
+<p>一方池是一款可离线游玩的单机锦鲤池 app：喂鱼、看它们长大、认识每一条鱼。
+本 app 只收集<strong>可关闭的匿名化使用统计</strong>（见下文「使用统计」）；没有崩溃上报、没有广告、没有内购、没有账号，不使用广告 ID，也没有自己的服务器。</p>
+<p><strong>权限：</strong>除使用统计所需的网络访问外，只有「振动」（喂鱼时的短触感反馈，跟随手机的触感反馈设置）。不申请位置、相机、麦克风、通讯录或存储权限。</p>
+<p><strong>保存在手机上的内容：</strong>池子的随机种子、你的鱼（品种、大小、成长，以及你起的名字）、几份按日期保存的存档备份、首次启动画面是否已显示的标记、你对使用统计的选择，以及你第一次打开 app 的日期（只用于计算研究天数，见下文），都只保存在手机上本 app 的私有空间。
+app 会读取手机的两项系统设置（触感反馈、动画是否开启）以配合你的手机，但不保存、不发送。这些内容不会离开你的手机，我们也收不到（下文的使用统计是单独的事件，不是你的存档）；本 app 的数据不参与 Android 自动云备份，卸载即全部删除。</p>
+<h2 id="analytics-zh">使用统计（默认开启，可以关闭）</h2>
+<p>本 app 通过 Google 运营的 <strong>Google Analytics for Firebase</strong> 发送匿名化的使用统计。默认开启，你可以随时在 app 设置里关闭「分析数据」：关闭后手机上立即停止收集，重启 app 后仍保持关闭。app 在恢复损坏存档期间不发送任何内容。</p>
+<p><strong>发送的内容：</strong>打开 app（冷启动或离开一段时间后返回，以及池子的天数区间，如「第 4–7 天」）、第一分钟的几个步骤（看到池子、第一次手喂、起名或跳过、第一次特写）、喂食（撒饵或手喂，鱼有没有吃）、打开特写或第 1 天对比、看到成长变化、产卵和移动小鱼（数量区间）、拍照、看到扩建介绍和购买结果、存档事件（存档没能写入，或从备份恢复），以及修改设置。每个事件只带固定列表里的几个标签，<strong>绝不</strong>包含鱼的名字、你输入的任何文字，也不自带任何时间或日期。
+和所有使用它的 app 一样，Google Analytics 还会记录为本次安装随机生成的 <strong>app 实例 ID</strong>、收到每个事件的时间、app 版本和基本设备信息（机型、Android 版本、语言，以及根据网络推断的国家或地区；Google Analytics 不保存 IP 地址本身），以及它自己的几个事件，例如首次打开和开始一次使用。</p>
+<p><strong>不发送的内容：</strong>你的姓名、邮箱、电话、精确位置、广告 ID、池子存档和鱼的名字。广告功能、广告个性化和自动屏幕上报均已关闭，数据不用于广告。</p>
+<p><strong>研究版本：</strong>如果你参加短期研究（见「测试计划」），研究版本还会附上你的研究编号（如 S01），并在「打开 app」事件里附上自你第一次打开 app 以来的天数（第 0 到第 7 天，之后为「8 天以上」）。我们把这些事件导出到自己电脑上的表格，研究结束 90 天后删除该导出。</p>
+<p><strong>用途、保留与删除：</strong>使用统计只用于了解和改进本 app（例如新玩家能否在第一分钟内喂到一条鱼、大家会不会回来）。统计是匿名化的：我们看到的是总数和趋势，不知道你是谁。数据加密传输（HTTPS），由 Google 作为服务提供方代我们处理，适用 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。Google Analytics 最多保留事件数据 14 个月，之后删除。如需删除已从你的安装收集的统计，请发邮件给我们；因为数据是匿名化的，我们会告诉你如何找到所需的标识。</p>
 <p><strong>测试计划：</strong>正式上架前，本 app 通过 Google Play 测试轨道提供。加入测试时，你的 Google 账号邮箱会被加进 Google Play 管理中心的测试名单，Google Play 借此让你安装测试版。
 我们只用这个邮箱管理测试名单、发送测试邀请，不会把它放进 app。若某次测试是短期研究，我们会给每位参与者一个编号（如 S01），编号与邮箱的对照表只保存在我们自己的电脑上，研究结束 90 天后删除。
 你可以随时在本 app 的 Google Play 页面退出测试，也可以发邮件要求我们删除你的邮箱。</p>
-<p><strong>与谁共享：</strong>无。本 app 不收集数据，因此没有可出售或共享的内容。本 app 面向 13 岁以上用户，不属于「家庭」计划。</p>
-<p><strong>政策变更：</strong>如果 app 处理的数据有任何变化（例如以后版本加入可选的使用统计或一次性购买），本页会在该版本发布之前更新，并更新顶部日期。</p>
+<p><strong>与谁共享：</strong>我们不出售数据，也不与任何人共享供其自用。使用统计（除非你已关闭）由 Google（Google Analytics for Firebase）代我们处理，如上所述；除此之外本 app 不发送任何内容。本 app 面向 13 岁以上用户，不属于「家庭」计划，不会有意收集儿童的个人信息。</p>
+<p><strong>政策变更：</strong>如果 app 处理的数据有任何变化（例如以后版本加入一次性购买），本页会在该版本发布之前更新，并更新顶部日期。</p>
 <p><strong>联系：</strong><a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>（yzyy，新加坡）。</p>
