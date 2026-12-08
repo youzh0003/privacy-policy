@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <title>Privacy Policy — Last Ferry Out</title>
 <h1>Privacy Policy — Last Ferry Out</h1>
-<p>Last updated: December 7, 2026</p>
+<p>Last updated: December 9, 2026</p>
 
 <h2>Which app and developer this policy covers</h2>
 <p>This privacy policy applies to the following Android application and its
@@ -22,34 +22,91 @@ developer, as listed on Google Play:</p>
 
 <p>Last Ferry Out ("the app") is a single-player puzzle game that plays offline: you are the
 ferryman on a fog-bound pier, you listen to the passengers, check their reflections in the
-water and decide who boards the last ferry. This page explains what data the app handles.
+water and decide who boards the last ferry. This page explains what data the app handles,
+including the optional usage statistics added in version 1.0.12.
 The app is provided by yzyy, an individual developer based in Singapore ("we", "us").</p>
 
 <h2>Summary</h2>
 <ul>
-  <li><strong>The app collects no data.</strong> It contains no analytics, no crash
-      reporting and no advertising SDK, and it sends nothing about you or your play to us
-      or to anyone else.</li>
+  <li><strong>The app sends pseudonymous usage statistics to Google Analytics for
+      Firebase, which you can switch off.</strong> In the EEA, the UK and Switzerland they
+      are off until you allow them; elsewhere they are on unless you switch them off (see
+      <a href="#usage-statistics">Usage statistics</a>). It contains no crash reporting and
+      no advertising SDK.</li>
   <li><strong>One optional one-time purchase, the full crossing</strong>, is processed by
       <strong>Google Play Billing</strong>. Google handles the payment; we never see
       your payment details (see <a href="#purchases">Purchases</a>).</li>
-  <li><strong>The app has no server of its own.</strong> It uses the network only to talk
-      to Google Play for the purchase and to check, on your device, whether your Google
-      account owns it.</li>
+  <li><strong>The app has no server of its own.</strong> It uses the network to talk to
+      Google Play for the purchase, to check, on your device, whether your Google account
+      owns it, and, while usage statistics are on, to send them to Google Analytics for
+      Firebase.</li>
   <li><strong>No account and no sign-in.</strong> We never ask for your name, email
       or phone number.</li>
   <li><strong>No ads and no tracking across apps.</strong> The app does not use or
-      collect an advertising ID.</li>
+      collect an advertising ID. The only third-party SDK that can send data is Google
+      Analytics for Firebase, and only while usage statistics are on.</li>
   <li><strong>No location, camera, microphone, contacts or storage permission.</strong>
-      The app requests only <em>Google Play billing</em> (for the purchase) and
-      <em>internet / network state</em> (so Google Play Billing can reach Google Play).</li>
+      The app requests <em>Google Play billing</em> (for the purchase) and <em>internet /
+      network state</em> (so it can reach Google Play and, while usage statistics are on,
+      Google Analytics). Google Analytics for Firebase adds <em>wake lock</em> (to finish
+      sending a batch of statistics) and access to the <em>Play install referrer</em>
+      (how the app came to be installed).</li>
 </ul>
 
 <h2>What is stored on your phone</h2>
-<p>The app keeps a save file and your settings (language) in its own private storage on
-your device. This includes your game progress: the night you are on and who you let board
+<p>The app keeps a save file and your settings (language, and your usage-statistics
+choice) in its own private storage on your device. This includes your game progress: the night you are on and who you let board
 or left behind. It never leaves your phone, and we never receive it. Uninstalling the app
 deletes all of it.</p>
+
+<h2 id="usage-statistics">Usage statistics (from version 1.0.12)</h2>
+<p>From version 1.0.12 (build 19) the game can send pseudonymous usage statistics through
+Google Analytics for Firebase, a service run by Google.</p>
+<p><strong>In the European Economic Area, the United Kingdom and Switzerland</strong>
+nothing is collected until you tap <strong>Allow</strong> on the card the game shows when
+it opens. <strong>No thanks</strong> (or closing the card without answering) keeps
+statistics off, and nothing is stored to send later; if you close the card without
+answering, it is shown again the next time you open the game. The game also shows the card,
+and keeps statistics off until you answer, when the phone uses any European time zone or
+when it cannot tell where the device is. <strong>Everywhere else, usage statistics are on
+by default.</strong> The game decides this on your device from your SIM and network
+country, your phone's region setting and its time zone; nothing is sent to work it out.</p>
+<p>Wherever you are, you can switch statistics off or on at any time with the
+<strong>Statistics</strong> switch at the bottom of the title screen; off takes effect
+straight away and stays off until you switch it on again.</p>
+<p>While statistics are on, the game sends these events: starting or continuing a game
+(with the game's language), starting and ending a night and each crossing (with how many
+passengers were seated, refused, lost or were hollows, and whether the lamp's oil ran out),
+tapping a passenger, each look with the lamp (whether it ran its full length and whether
+the water could show something wrong), your Seat / Refuse choices (how many passengers each
+covered, how many looks they had, whether they were human), the ending reached, starting the
+voyage again, seeing the full crossing offer (which screen and which wording), turning
+statistics on (Allow or the switch), and starting, completing, cancelling, pending, failing or restoring
+the purchase. Each event carries only a few fixed labels or small counts (for example the
+night number or which screen showed the offer), never free text and never a time or
+duration.</p>
+<p>While statistics are on, Google Analytics also records some events by itself: the
+first time the app is opened (<code>first_open</code>), the start of each session
+(<code>session_start</code>), time the app spends in the foreground
+(<code>user_engagement</code>), app updates (<code>app_update</code>) and similar
+device events such as an Android update, and, when you buy the full crossing, an
+<code>in_app_purchase</code> event with the product ID, price and currency (not your
+payment details). It also records a random app instance ID created for this install, your
+app version, basic device information (model, Android version, language), how the app came
+to be installed (the Play install referrer), and an approximate location (country and city
+level) that Google derives from your IP address; Google Analytics does not store the IP
+address itself. It uses these to count how many installs do what.</p>
+<p>It does not receive your name, email, phone number, precise location, advertising ID,
+card or other payment details, or your save file. Advertising and personalised-ads
+features are switched off everywhere, and the data is not used for ads. Statistics are
+pseudonymous: we see totals and trends, not who you are. Data is sent encrypted (HTTPS).
+Google processes it for us as a service provider under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses data from
+apps that use its services</a>. Google Analytics keeps event data for up to 14 months and
+then deletes it. To ask us to delete statistics already collected from your install, email
+us; because they are pseudonymous we may ask you for details that let us find your install
+(such as its app instance ID).</p>
 
 <h2 id="purchases">Purchases</h2>
 <p>The app is free to download, and nights 1–3 are free to play. The
@@ -66,23 +123,26 @@ is sent to us. Google's handling of the purchase is governed by the
 purchase history are managed in your Google Play account.</p>
 
 <h2>Who the data is shared with</h2>
-<p>Nobody. We do not collect data, so there is nothing to sell or share. The purchase is
-handled by Google Play, as described above.</p>
+<p>We do not sell data and do not share it with anyone for their own use. While usage
+statistics are on (because you allowed them, or by default outside the EEA, the UK and
+Switzerland), they are processed by Google (Google Analytics for Firebase) on our behalf, as
+described above. The purchase is handled by Google Play, as described above. Otherwise the
+game sends nothing.</p>
 
 <h2>Children</h2>
 <p>This app is not directed to children. It is intended for teenagers and adults
 (13 and over) and is not part of Google Play's Designed for Families programme.
-It does not collect personal information from anyone, children included.</p>
+It does not knowingly collect personal information from children.</p>
 
 <h2>Security</h2>
 <p>Your save file and the purchase flag stay in the app's private storage, which other
 apps on the phone cannot read. We hold no server and no database, so there is no account
-of yours for anyone to break into.</p>
+of yours for anyone to break into. Usage statistics, while on, are sent encrypted to Google
+and are not stored by us.</p>
 
 <h2>Changes to this policy</h2>
-<p>If what the app handles ever changes (for example optional usage statistics in a later
-version), this page changes with it before that version is released, and the date at the
-top is updated.</p>
+<p>If what the app handles ever changes, this page changes with it before that version is
+released, and the date at the top is updated.</p>
 
 <h2>Contact</h2>
 <p>Questions or requests:
@@ -91,7 +151,7 @@ top is updated.</p>
 <hr>
 
 <h1 id="zh-hans">隐私政策 —— 雾港末班渡（Last Ferry Out）</h1>
-<p>最后更新：2026 年 12 月 7 日</p>
+<p>最后更新：2026 年 12 月 9 日</p>
 <h2>本政策涵盖哪一个 app、哪一位开发者</h2>
 <ul>
   <li><strong>App 名称：</strong>Last Ferry Out（在 Google Play 以 "Last Ferry Out: Doppelganger" 上架，原名 "Last Ferry Out"；简体中文名为「雾港末班渡：剧情推理解谜」，原名「雾港末班渡」）。本政策涵盖以上任一名称下的本 app。</li>
@@ -99,12 +159,18 @@ top is updated.</p>
   <li><strong>开发者名称（Google Play 开发者账号）：</strong>yzyy，位于新加坡的个人开发者</li>
   <li><strong>联系邮箱：</strong><a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a></li>
 </ul>
-<p>雾港末班渡是一款可离线游玩的单机解谜游戏。<strong>游戏不收集任何数据</strong>：
-没有统计分析、没有崩溃上报、没有广告、没有账号，不使用广告 ID，也没有自己的服务器，不会把关于你或你游玩的任何信息发送给我们或任何第三方。</p>
+<p>雾港末班渡是一款可离线游玩的单机解谜游戏。没有崩溃上报、没有广告、没有账号，不使用广告 ID，也没有自己的服务器。</p>
+<h2 id="zh-usage-statistics">游玩统计（自 1.0.12 版起）</h2>
+<p>自 1.0.12 版（build 19）起，游戏可通过 Google Analytics for Firebase（由 Google 运营的服务）发送化名游玩统计。</p>
+<p><strong>在欧洲经济区、英国和瑞士</strong>，只有在你于游戏打开时出现的卡片上点「允许」之后才会收集；点「不用了」或不作答关闭卡片，则保持关闭，也不会先存起来日后发送；不作答关闭的话，下次打开游戏时卡片会再次出现。手机使用任一欧洲时区，或游戏无法判断设备所在地区时，也会显示这张卡片，作答前保持关闭。<strong>在其他地区，游玩统计默认开启。</strong>地区由游戏在你的设备上根据 SIM 卡和网络所属国家、手机的地区设置及时区判断，判断过程不发送任何数据。</p>
+<p>无论身在何处，都可随时用标题画面底部的「统计」开关关闭或开启，关闭立即生效，并保持关闭直到你再次开启。</p>
+<p>统计开启时，游戏会发送以下事件：开始或继续游戏（及游戏语言）、每一夜和每次渡船的开始与结束（上船、被拒、失去的人数、其中有几个空壳、灯油是否用尽）、点选乘客、每次点灯（是否照满时长、水中是否可能显出异样）、上船或拒绝的选择（一次涉及几人、看过几次、是否为人）、到达的结局、重新开始航程、查看完整航程的购买卡片（在哪个画面、哪种文案）、开启统计（点「允许」或打开开关），以及购买的开始、完成、取消、待处理、失败或恢复。每条事件只带几个固定标签或很小的计数（例如第几夜、在哪个画面看到购买卡片），不含自由文字，也不含时间或时长。</p>
+<p>统计开启时，Google Analytics 还会自动记录一些事件：首次打开（<code>first_open</code>）、每次会话开始（<code>session_start</code>）、app 在前台的时长（<code>user_engagement</code>）、app 更新（<code>app_update</code>）及 Android 系统更新等类似的设备事件，以及购买完整航程时的 <code>in_app_purchase</code> 事件（含商品 ID、价格和币种，不含付款信息）。它还会记录本次安装的随机应用实例 ID、app 版本、基本设备信息（型号、Android 版本、语言）、安装来源（Play 安装引荐信息），以及 Google 由你的 IP 地址推断的大致位置（国家和城市级别）；Google Analytics 不保存 IP 地址本身。这些信息用于统计有多少安装做了什么。</p>
+<p>不收集姓名、邮箱、电话、精确位置、广告 ID、卡号等付款信息或存档；广告及个性化广告功能在所有地区均已关闭，数据不用于广告。统计为化名：我们只看总数和趋势，不知道你是谁。数据经加密（HTTPS）传送，由 Google 作为我们的服务提供方处理，受 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>约束，保留最长 14 个月后删除。如需删除已从你的安装收集的统计，请发邮件给我们；因为统计是化名的，我们可能需要你提供能找到该安装的信息（例如应用实例 ID）。除此之外，我们不出售数据，也不与任何人共享供其自用。</p>
 <p><strong>购买：</strong>第 1–3 夜免费。「完整航程」是可选的<strong>一次性购买</strong>（非订阅），
 由 <strong>Google Play 结算（Google Play Billing）</strong>处理：付款由 Google 完成，我们不会收到或保存你的卡号、账单地址、姓名等任何付款信息。
 是否已购买，由 app <strong>在你的设备上</strong>向 Google Play 查询；结果只以「已拥有 / 未拥有」标记保存在本机，不会发送给我们。
 退款与购买记录在你的 Google Play 账号中管理，受 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>约束。</p>
-<p><strong>权限：</strong>只有「Google Play 结算」和「网络 / 网络状态」（仅供 Google Play 结算连接 Google Play）。
-游戏存档与设置（语言）只保存在你手机上本 app 的私有空间，卸载即全部删除。
+<p><strong>权限：</strong>「Google Play 结算」和「网络 / 网络状态」（用于连接 Google Play，以及统计开启时连接 Google Analytics）；Google Analytics for Firebase 另加「防止休眠」（发送完一批统计）和读取「Play 安装引荐信息」（安装来源）。
+游戏存档与设置（语言、游玩统计的选择）只保存在你手机上本 app 的私有空间，卸载即全部删除。
 本 app 面向 13 岁以上用户，不属于「家庭」计划。</p>
