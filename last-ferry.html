@@ -31,8 +31,8 @@ The app is provided by yzyy, an individual developer based in Singapore ("we", "
   <li><strong>The app sends pseudonymous usage statistics to Google Analytics for
       Firebase, which you can switch off.</strong> The default depends on device region
       signals; your saved choice takes precedence (see
-      <a href="#usage-statistics">Usage statistics</a>). It contains no crash reporting and
-      no advertising SDK.</li>
+      <a href="#usage-statistics">Usage statistics</a>). It contains no crash-reporting SDK
+      and no advertising SDK.</li>
   <li><strong>One optional one-time purchase, the full crossing</strong>, is processed by
       <strong>Google Play Billing</strong>. Google handles the payment; we never see
       your payment details (see <a href="#purchases">Purchases</a>).</li>
@@ -91,7 +91,12 @@ full length and whether the water could show something wrong), your Seat / Refus
 (how many passengers each covered, how many looks they had, whether they were human), the
 ending reached, starting the voyage again, seeing the full crossing offer (which screen and
 which wording), turning statistics on (Allow or the switch), and starting, completing,
-cancelling, pending, failing or restoring the purchase. The custom parameters supplied by
+cancelling, pending, failing or restoring the purchase. From version 1.1.2 it also sends
+one event when the game detects an error: the kind (an engine error, a script error, a
+shader error, or a problem the game found itself, such as a save it cannot read), which part
+of the game it came from (one of a few fixed labels) and the night being played. It never
+sends the error message, file names or anything you entered, and sends at most one such
+event per kind and part each time the game runs. The custom parameters supplied by
 the game contain only fixed labels or bounded counts, with no free text or measured
 durations. Google Analytics adds its own event metadata and automatically collected
 information, including engagement time, as described below.</p>
@@ -191,7 +196,7 @@ released, and the date at the top is updated.</p>
 
 <h2>摘要</h2>
 <ul>
-  <li><strong>本 app 会向 Google Analytics for Firebase 发送化名游玩统计，你可以关闭。</strong>默认状态取决于设备的地区信号；你已保存的选择优先（见<a href="#zh-usage-statistics">游玩统计</a>）。本 app 不含崩溃上报，也不含广告 SDK。</li>
+  <li><strong>本 app 会向 Google Analytics for Firebase 发送化名游玩统计，你可以关闭。</strong>默认状态取决于设备的地区信号；你已保存的选择优先（见<a href="#zh-usage-statistics">游玩统计</a>）。本 app 不含崩溃上报 SDK，也不含广告 SDK。</li>
   <li><strong>唯一的可选一次性购买「完整航程」</strong>由 <strong>Google Play 结算（Google Play Billing）</strong>处理。付款由 Google 完成，我们看不到你的付款信息（见<a href="#zh-purchases">购买</a>）。</li>
   <li><strong>本 app 没有自己的服务器。</strong>它使用网络连接 Google Play 进行购买、在你的设备上查询你的 Google 账号是否已拥有该购买、显示 Google Play 评价提示，并在游玩统计开启时将统计发送给 Google Analytics for Firebase。</li>
   <li><strong>没有账号，无需登录。</strong>我们从不要求你提供姓名、邮箱或电话号码。</li>
@@ -207,7 +212,7 @@ released, and the date at the top is updated.</p>
 <p>如果你尚未作出选择，游戏会根据 SIM 卡所属国家、网络所属国家、设备地区和时区判断是否先询问。信号对应欧洲经济区、英国、瑞士、规则涵盖的其他地区，或使用欧洲及规则列出的其他时区，或没有可用的国家信号时，统计会保持关闭，直到你在游戏打开时出现的卡片上点「允许」。否则统计默认开启。这是在设备上作出的估计，不能可靠确定你的实际所在地。判断不使用网络查询。已保存的选择在所有地区均适用。点「不用了」会保持关闭，也不会先存起来日后发送；未作答就关闭卡片，则保持关闭并在下次启动时再次询问。</p>
 <p>无论身在何处，都可随时用标题画面底部的「统计」开关关闭或开启；关闭立即生效，并保持关闭直到你再次开启。</p>
 <p>关闭统计会停止收集分析事件。但不会删除此前已收集的统计，也不会删除统计开启后创建的 Firebase 安装 ID。Firebase 安装 ID 与 Analytics 应用实例 ID 是不同的标识。</p>
-<p>统计开启时，游戏会发送以下事件：开始或继续游戏（及游戏语言）、开始或恢复一夜、结束一夜，以及结束每次渡船（上船、被拒、失去的人数、其中有几个空壳、灯油是否用尽）、点选乘客、每次点灯（是否照满时长、水中是否可能显出异样）、上船或拒绝的选择（一次涉及几人、看过几次、是否为人）、到达的结局、重新开始航程、查看完整航程的购买卡片（在哪个画面、哪种文案）、开启统计（点「允许」或打开开关），以及购买的开始、完成、取消、待处理、失败或恢复。游戏为这些事件提供的自定义参数只包含固定标签或有上限的计数，不含自由文字或实测时长。Google Analytics 还会添加自身的事件元数据及自动收集的信息，包括下文所述的前台使用时长。</p>
+<p>统计开启时，游戏会发送以下事件：开始或继续游戏（及游戏语言）、开始或恢复一夜、结束一夜，以及结束每次渡船（上船、被拒、失去的人数、其中有几个空壳、灯油是否用尽）、点选乘客、每次点灯（是否照满时长、水中是否可能显出异样）、上船或拒绝的选择（一次涉及几人、看过几次、是否为人）、到达的结局、重新开始航程、查看完整航程的购买卡片（在哪个画面、哪种文案）、开启统计（点「允许」或打开开关），以及购买的开始、完成、取消、待处理、失败或恢复。1.1.2 及以后版本，游戏检测到错误时还会发送一个事件：错误类型（引擎错误、脚本错误、着色器错误，或游戏自己发现的问题，例如读不了的存档）、出错的游戏部分（几个固定标签之一）和正在进行的夜数；不含错误信息、文件名或你输入的任何内容，每次运行时每种类型和部分最多发送一次。游戏为这些事件提供的自定义参数只包含固定标签或有上限的计数，不含自由文字或实测时长。Google Analytics 还会添加自身的事件元数据及自动收集的信息，包括下文所述的前台使用时长。</p>
 <p>统计开启时，Google Analytics 还会自动记录一些事件：首次打开（<code>first_open</code>）、每次会话开始（<code>session_start</code>）、app 在前台的时长（<code>user_engagement</code>）、app 更新（<code>app_update</code>）及 Android 系统更新等类似的设备事件，以及购买完整航程时的 <code>in_app_purchase</code> 事件（含商品 ID、价格和币种，不含付款信息）。它还会记录本次安装的随机应用实例 ID、app 版本、基本设备信息（型号、Android 版本、语言）、安装来源（Play 安装引荐信息），以及 Google 由你的 IP 地址推断的大致位置（国家和城市级别）；Google Analytics 不保存 IP 地址本身。统计首次开启时，Firebase 还会为本次安装创建一个 Firebase 安装 ID。这些信息用于统计有多少安装做了什么。</p>
 <p>它不会收到你的姓名、邮箱、电话号码、精确位置、广告 ID、卡号等付款信息或存档。本 app 在所有地区为其统计关闭 Google Analytics 广告功能和个性化广告信号，数据不用于广告。统计使用化名标识，可关联同一应用实例的事件，但不包含你的姓名、邮箱或电话号码。数据经加密（HTTPS）传送。Google 作为我们的服务提供方处理这些数据，受 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>约束；另见 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用来自使用其服务的 app 的数据</a>。我们的 Analytics 设置不与 Google 共享这些数据供其用于自身产品和服务，Google 信号已关闭，本 app 的数据流也未关联任何广告产品。这些设置允许 Google 将汇总并去标识化的衡量数据用于建模和基准比较，并允许 Google 技术支持在需要时访问 Analytics 账号。Google Analytics 按我们的 Analytics 属性保留设置保存用户级和事件级数据：目前事件级数据保留 2 个月，用户级数据保留 14 个月。这些设置不限制标准汇总报告的保留期限，用户标识的保留期限也可能因新活动重新计算。关闭统计不会删除此前已收集的数据。如需删除已从你的安装收集的统计，请发邮件给我们；因为统计是化名的，我们可能需要你提供能找到该安装的信息（例如应用实例 ID）。</p>
 
