@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <title>Privacy Policy — 墨水屏黃曆：農民曆・電子紙月曆 (Ink Almanac)</title>
 <h1>Privacy Policy — 墨水屏黃曆：農民曆・電子紙月曆 (Ink Almanac)</h1>
-<p>Effective date: November 29, 2026</p>
+<p>Effective date: December 15, 2026 (adds usage statistics; first version November 29, 2026)</p>
 
 <h2>Which app and developer this policy covers</h2>
 <p>This privacy policy applies to the following Android application and its
@@ -36,8 +36,11 @@ page explains every way data can leave your device.</p>
       your device location.</li>
   <li><strong>Stability data:</strong> Firebase Crashlytics and its supporting Firebase SDKs send
       diagnostic, installation and session data to Google to help us monitor app stability, including
-      when no crash occurs (see <a href="#crashes">Crash and stability data</a>). We do not use Google
-      Analytics for Firebase.</li>
+      when no crash occurs (see <a href="#crashes">Crash and stability data</a>).</li>
+  <li><strong>Usage statistics:</strong> Google Analytics for Firebase records how the app is used
+      (for example that it was opened, which page was chosen, a date-arrow tap or an export), with an
+      app-instance ID, approximate location and device information. It never receives the dates you
+      look at, almanac content, your city or your photo (see <a href="#analytics">Usage statistics</a>).</li>
   <li>No ads, no advertising ID, no account, no sign-in, no purchases. We have no server of our own.</li>
   <li>No location, camera, microphone, contacts, storage, Bluetooth or notification permission. The
       app asks for no runtime permission at all.</li>
@@ -84,6 +87,28 @@ Crashlytics begins removing crash data and associated identifiers from its live 
 after 90 days; other Firebase data follows Firebase's own retention rules. We do not sell this data
 or share it with anyone else.</p>
 
+<h2 id="analytics">Usage statistics (Google Analytics for Firebase, Google)</h2>
+<p>To learn which parts of the app are used, the app uses Google Analytics for Firebase. It sends:</p>
+<ul>
+  <li><strong>App interactions:</strong> that the app was opened, which page was chosen (today, month
+      or photo), that a date arrow (back or forward) or "back to today" was tapped, and that a page was
+      exported; plus Google's automatic events such as first open, session start, screens viewed and
+      app updates. Each event carries the time Google receives it. We never send the dates you look at,
+      almanac or lunar content, holiday settings, your city, your photo or anything you export.</li>
+  <li><strong>App-instance ID:</strong> a random identifier for this installation, created by Firebase.
+      It is reset when you uninstall the app or clear its data.</li>
+  <li><strong>Approximate location:</strong> country and region, which Google derives from your IP
+      address. The app does not read your device location.</li>
+  <li><strong>Device information:</strong> device model, OS version, language, screen size, app
+      version and similar technical details.</li>
+</ul>
+<p>The app does not collect the advertising ID: the advertising-ID permission is removed and
+advertising-ID collection, Android-ID (SSAID) collection and ad personalisation are turned off. The
+data is pseudonymous (linked to the app-instance ID, not to your name or account); it is not
+anonymous. It is sent encrypted (HTTPS), processed by Google for us as a service provider under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>, kept for the retention period
+set in Google Analytics (at most 14 months for event-level data), not sold and not used for ads.</p>
+
 <h2>Bluetooth</h2>
 <p>This version of the app has no Bluetooth features and requests no Bluetooth permission. If a
 future version adds sending pages to e-paper tags over Bluetooth, this page will be updated before
@@ -92,7 +117,7 @@ that version is released.</p>
 <h2>Deleting your data</h2>
 <p>Uninstalling removes the app's private local data, including the photo copy. Images you shared,
 Android backups and data already sent to Google are handled separately by the receiving app or
-service; stability data sent to Google expires on the schedule above. The app has no user accounts and
+service; stability and usage data sent to Google expire on the schedules above. The app has no user accounts and
 never asks for your name or email. For help, write to
 <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>.</p>
 
@@ -111,7 +136,7 @@ and the date at the top is updated.</p>
 
 <h1 id="zh-hant" lang="zh-Hant">隱私權政策 —— 墨水屏黃曆：農民曆・電子紙月曆</h1>
 <div lang="zh-Hant">
-<p>生效日期：2026 年 11 月 29 日</p>
+<p>生效日期：2026 年 12 月 15 日（新增使用統計；初版 2026 年 11 月 29 日）</p>
 <h2>本政策涵蓋的 App 與開發者</h2>
 <ul>
   <li><strong>App 名稱：</strong>墨水屏黃曆：農民曆・電子紙月曆（Google Play 繁體中文名稱「墨水屏黃曆：農民曆・電子紙月曆」，簡體中文名稱「墨水屏黄历：农民历・电子纸月历」，英文名稱「Ink Almanac: Lunar Calendar」）</li>
@@ -124,7 +149,8 @@ and the date at the top is updated.</p>
 <p><strong>照片：</strong>我們不會上傳你選擇的照片。你用系統相片挑選器選的照片，App 會在私有空間保存一份縮小的副本（最長邊不超過 1600 像素），這份副本排除在 Android 備份與裝置轉移之外；換照片即取代。</p>
 <p><strong>設定與匯出：</strong>尺寸、頁面語言、假日地區、週起始、紅色開關、照片顆粒風格、日期欄開關、天氣開關與城市，以及最近一次天氣快取存在裝置上；若你開啟系統備份，Android 可能把它們備份到你的 Google 帳號。匯出的 PNG 透過 Android 系統分享傳給你選擇的 App 或對象，我們不會收到。</p>
 <p><strong>天氣（可關閉）：</strong>安裝後預設沒有城市，選好城市前不會發出天氣請求。之後 App 會透過 HTTPS 向 MET Norway（挪威氣象局，api.met.no）查詢預報：在開啟 App 或變更城市、天氣設定時按需更新，已開始的請求可能在切到背景後完成。請求內容是你從城市清單選的城市座標（向零截斷至小數點後兩位）、包含 App 版本、套件名稱與 Android 平台的 App 識別字串，以及標準 HTTP 快取標頭，不含帳號、裝置 ID 或個人聯絡資料。MET Norway 會隨請求收到你的 IP 位址，並可能依其<a href="https://api.met.no/doc/TermsOfService">服務條款</a>記錄。App 從不讀取裝置位置。</p>
-<p><strong>當機與穩定性資料：</strong>App 使用 Firebase Crashlytics（連同 Firebase Installations 與 Firebase Sessions SDK）。Firebase Crashlytics 及其相關 Firebase SDK 會向 Google 傳送診斷、安裝與工作階段資料，協助我們監測 App 穩定性；未發生當機時也可能傳送，內容包括 Firebase 安裝識別碼、工作階段識別碼與時間，以及 App、SDK、裝置與網路的相關資訊。當機時另會傳送當機報告（堆疊、裝置型號、系統與 App 版本、時間、隨機安裝識別碼）。這些資料不含照片、匯出圖或城市；以 HTTPS 加密傳輸，由 Google 作為服務提供者依 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>代我們處理。Crashlytics 在 90 天後開始從線上及備份系統刪除當機資料與相關識別碼；其他 Firebase 資料依 Firebase 的保留規則處理。我們未使用 Google Analytics for Firebase，也不出售或與其他人分享這些資料。</p>
+<p><strong>當機與穩定性資料：</strong>App 使用 Firebase Crashlytics（連同 Firebase Installations 與 Firebase Sessions SDK）。Firebase Crashlytics 及其相關 Firebase SDK 會向 Google 傳送診斷、安裝與工作階段資料，協助我們監測 App 穩定性；未發生當機時也可能傳送，內容包括 Firebase 安裝識別碼、工作階段識別碼與時間，以及 App、SDK、裝置與網路的相關資訊。當機時另會傳送當機報告（堆疊、裝置型號、系統與 App 版本、時間、隨機安裝識別碼）。這些資料不含照片、匯出圖或城市；以 HTTPS 加密傳輸，由 Google 作為服務提供者依 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>代我們處理。Crashlytics 在 90 天後開始從線上及備份系統刪除當機資料與相關識別碼；其他 Firebase 資料依 Firebase 的保留規則處理。我們不出售或與其他人分享這些資料。</p>
+<p><strong>使用統計（Google Analytics for Firebase）：</strong>為了解哪些功能有人使用，App 使用 Google Analytics for Firebase，傳送：App 互動（開啟 App、選了哪一頁（今日、月曆或照片）、點了日期箭頭（往前或往後）或「回到今天」、匯出了一頁，以及 Google 的自動事件，如首次開啟、工作階段開始、瀏覽畫面與 App 更新；每個事件帶有 Google 收到的時間）、App 執行個體 ID（Firebase 為這次安裝產生的隨機識別碼，解除安裝或清除資料即重設）、大概位置（Google 由 IP 位址推得的國家與地區；App 不讀取裝置位置）、裝置資訊（型號、系統版本、語言、螢幕尺寸、App 版本等）。我們從不傳送你查看的日期、黃曆或農曆內容、假日設定、城市、照片或匯出內容。App 不收集廣告 ID：已移除廣告 ID 權限，並關閉廣告 ID 收集、Android ID（SSAID）收集與廣告個人化。這些資料是假名化的（連結到 App 執行個體 ID，而非你的姓名或帳號），並非匿名。資料以 HTTPS 加密傳輸，由 Google 作為服務提供者依 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>代我們處理，依 Google Analytics 設定的保留期限保存（事件層級資料最長 14 個月），不出售，也不用於廣告。</p>
 <p><strong>權限：</strong>不需任何執行期權限；沒有位置、相機、麥克風、聯絡人、儲存空間、藍牙或通知權限。這一版沒有藍牙功能；日後若加入藍牙傳送，會先更新本頁。無廣告、無帳號、免登入、無購買。</p>
 <p><strong>刪除資料：</strong>解除安裝會刪除 App 的私有本機資料（包括照片副本）。已分享的圖片、系統備份和已傳送給 Google 的資料，由相應的 App 或服務另行處理。</p>
 <p>本 App 不以兒童為對象。收集內容若有改變，我們會在該版本發布前更新本頁與生效日期。問題請寫信至 <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>（yzyy，新加坡）。</p>
@@ -134,14 +160,15 @@ and the date at the top is updated.</p>
 
 <h1 id="zh-hans" lang="zh-Hans">隐私政策 —— 墨水屏黄历：农民历・电子纸月历</h1>
 <div lang="zh-Hans">
-<p>生效日期：2026 年 11 月 29 日</p>
+<p>生效日期：2026 年 12 月 15 日（新增使用统计；初版 2026 年 11 月 29 日）</p>
 <ul>
   <li><strong>App 名称：</strong>墨水屏黄历：农民历・电子纸月历（繁体中文名称「墨水屏黃曆：農民曆・電子紙月曆」，英文名称「Ink Almanac: Lunar Calendar」）；包名 com.yzy.einkalmanac；Google Play 页面 <a href="https://play.google.com/store/apps/details?id=com.yzy.einkalmanac">play.google.com/store/apps/details?id=com.yzy.einkalmanac</a>；开发者 yzyy（新加坡个人开发者）；联系邮箱 <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a></li>
 </ul>
 <p><strong>照片：</strong>我们不会上传你选择的照片。你用系统照片选择器选的照片，App 在私有空间保存一份缩小的副本（最长边不超过 1600 像素），这份副本不参与 Android 备份与设备迁移；更换照片会替换应用保存的副本。</p>
 <p><strong>设置与导出：</strong>尺寸、页面语言、假日地区、周起始、红色开关、照片颗粒风格、日期栏开关、天气开关与城市，以及最近一次天气缓存存在设备上；开启系统备份时 Android 可能备份到你的 Google 账号。导出的 PNG 通过 Android 系统分享交给你选择的应用或对象，我们不会收到。</p>
 <p><strong>天气（可关闭）：</strong>安装后默认没有城市，选好城市前不会发出天气请求。之后 App 通过 HTTPS 向 MET Norway（api.met.no）查询预报：在打开 App 或更改城市、天气设置时按需更新，已开始的请求可能在切到后台后完成。请求包含城市清单中所选城市的坐标（向零截断至小数点后两位）、包含 App 版本、包名与 Android 平台的 App 标识，以及标准 HTTP 缓存头，不含账号、设备 ID 或个人联系方式。MET Norway 会随请求收到你的 IP 地址，并可能按其<a href="https://api.met.no/doc/TermsOfService">服务条款</a>记录。App 从不读取设备位置。</p>
-<p><strong>崩溃与稳定性数据：</strong>App 使用 Firebase Crashlytics（连同 Firebase Installations 与 Firebase Sessions SDK）。Firebase Crashlytics 及其相关 Firebase SDK 会向 Google 发送诊断、安装和会话数据，帮助我们监测应用稳定性；未发生崩溃时也可能发送，内容包括 Firebase 安装标识、会话标识与时间，以及应用、SDK、设备和网络的相关信息。崩溃时另会发送崩溃报告（堆栈、设备型号、系统与 App 版本、时间、随机安装标识符）。这些数据不含照片、导出图或城市；通过 HTTPS 加密发送，由 Google 作为服务提供商按 <a href="https://policies.google.com/privacy">Google 隐私政策</a>及 <a href="https://firebase.google.com/support/privacy">Firebase 隐私说明</a>处理。崩溃数据及其关联标识符在 90 天后开始从在线和备份系统删除；这一期限不代表所有 Firebase 数据采用同一保留规则。我们未使用 Google Analytics for Firebase，也不出售这些数据。</p>
+<p><strong>崩溃与稳定性数据：</strong>App 使用 Firebase Crashlytics（连同 Firebase Installations 与 Firebase Sessions SDK）。Firebase Crashlytics 及其相关 Firebase SDK 会向 Google 发送诊断、安装和会话数据，帮助我们监测应用稳定性；未发生崩溃时也可能发送，内容包括 Firebase 安装标识、会话标识与时间，以及应用、SDK、设备和网络的相关信息。崩溃时另会发送崩溃报告（堆栈、设备型号、系统与 App 版本、时间、随机安装标识符）。这些数据不含照片、导出图或城市；通过 HTTPS 加密发送，由 Google 作为服务提供商按 <a href="https://policies.google.com/privacy">Google 隐私政策</a>及 <a href="https://firebase.google.com/support/privacy">Firebase 隐私说明</a>处理。崩溃数据及其关联标识符在 90 天后开始从在线和备份系统删除；这一期限不代表所有 Firebase 数据采用同一保留规则。我们不出售这些数据。</p>
+<p><strong>使用统计（Google Analytics for Firebase）：</strong>为了解哪些功能有人使用，App 使用 Google Analytics for Firebase，发送：应用互动（打开 App、选了哪一页（今日、月历或照片）、点了日期箭头（往前或往后）或“回到今天”、导出了一页，以及 Google 的自动事件，如首次打开、会话开始、浏览画面和应用更新；每个事件带有 Google 收到的时间）、应用实例 ID（Firebase 为这次安装生成的随机标识，卸载或清除数据即重置）、大致位置（Google 由 IP 地址推得的国家和地区；App 不读取设备位置）、设备信息（型号、系统版本、语言、屏幕尺寸、App 版本等）。我们从不发送你查看的日期、黄历或农历内容、假日设置、城市、照片或导出内容。App 不收集广告 ID：已移除广告 ID 权限，并关闭广告 ID 收集、Android ID（SSAID）收集和广告个性化。这些数据是假名化的（关联到应用实例 ID，而非你的姓名或账号），并非匿名。数据通过 HTTPS 加密发送，由 Google 作为服务提供商按 <a href="https://policies.google.com/privacy">Google 隐私政策</a>代我们处理，按 Google Analytics 设置的保留期限保存（事件级数据最长 14 个月），不出售，也不用于广告。</p>
 <p><strong>权限：</strong>无需任何运行时权限；没有位置、相机、麦克风、联系人、存储、蓝牙或通知权限。这一版没有蓝牙功能；日后若加入蓝牙发送，会先更新本页。无广告、无账号、免登录、无购买。</p>
 <p><strong>删除数据：</strong>卸载仅删除应用的私有本地数据（包括照片副本），已分享图片、系统备份和已发送给 Google 的数据由相应应用或服务另行处理。</p>
 <p>本 App 不面向儿童。数据处理方式改变时，我们会在相关版本发布前更新本政策及生效日期。问题请写信至 <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>（yzyy，新加坡）。</p>
