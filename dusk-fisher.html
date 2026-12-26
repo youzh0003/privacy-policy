@@ -1,7 +1,7 @@
 <meta charset="utf-8">
 <title>Privacy Policy — Dusk Fisher</title>
 <h1>Privacy Policy — Dusk Fisher</h1>
-<p>Last updated: December 7, 2026</p>
+<p>Last updated: December 26, 2026</p>
 
 <h2>Which app and developer this policy covers</h2>
 <p>This privacy policy applies to the following Android application and its
@@ -27,8 +27,9 @@ individual developer based in Singapore ("we", "us").</p>
 
 <h2>Summary</h2>
 <ul>
-  <li><strong>The game collects no personal data.</strong> From version 1.1.0 it can send
-      <strong>optional, pseudonymous usage statistics</strong> through Google Analytics for
+  <li><strong>The game does not collect your name or email, and has no accounts.</strong>
+      From version 1.1.0 it can send <strong>optional, pseudonymous usage statistics</strong>,
+      including an approximate location, through Google Analytics for
       Firebase, <strong>only if you tap "Allow"</strong> when asked. It is off until you do,
       and you can switch it off any time in Settings (see <a href="#analytics">Usage statistics</a>).</li>
   <li><strong>One optional one-time purchase, the Full Voyage</strong>, is processed by
@@ -36,26 +37,36 @@ individual developer based in Singapore ("we", "us").</p>
       your payment details (see <a href="#purchases">Purchases</a>).</li>
   <li><strong>The game has no server of its own.</strong> It uses the network to talk to
       Google Play for the purchase and the optional rating card, to check, on your device, whether your Google
-      account owns it, and, only if you allowed usage statistics, to send them to Google
-      Analytics for Firebase.</li>
+      account owns the Full Voyage, and, only if you allowed usage statistics, to send them to Google
+      Analytics for Firebase. The connection to Google Play does not depend on your answer about
+      statistics.</li>
   <li><strong>No account and no sign-in.</strong> We never ask for your name, email
       or phone number.</li>
   <li><strong>No ads, no crash reporting, no tracking across apps.</strong> The app does
-      not use or collect an advertising ID. The only third-party SDK that can send data is
-      Google Analytics for Firebase, and only after you allow it.</li>
+      not use or collect an advertising ID. It uses Google Play Billing for the purchase, Google Play
+      In-App Review for the optional rating card, and Google Analytics for Firebase for usage
+      statistics, the last one only after you allow it.</li>
   <li><strong>No location, camera, microphone, contacts or storage permission.</strong>
       The app requests <em>vibrate</em> (short haptic pulses, which you can switch off
       in Settings), <em>Google Play billing</em> (for the purchase) and
-      <em>internet / network state</em> (so Google Play Billing can reach Google Play).
+      <em>internet / network state</em> (so it can reach Google Play and, if you allowed usage
+      statistics, Google Analytics). Google Analytics for Firebase adds <em>wake lock</em> (to
+      finish sending a batch of statistics) and access to the <em>Play install referrer</em>
+      (how the app came to be installed). The app also declares an internal permission,
+      <code>com.yzy.duskfisher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, which only
+      protects its own internal messages and gives no access to personal data.
       Versions before 0.2.0 requested only <em>vibrate</em>.</li>
 </ul>
 
 <h2>What is stored on your phone</h2>
 <p>The app keeps a save file and your settings (language, volume, vibration,
-reduced motion, frame-rate cap) in its own private storage on your device. This
+reduced motion, frame rate, your answer about usage statistics) in its own private storage on your device. This
 includes your game progress: your boat, upgrades, money, the fish in your hold,
-your journal and the notes you have found. It never leaves your phone, and we
-never receive it. Uninstalling the app deletes all of it.</p>
+your journal and the notes you have found. The game never uploads these files, and we
+never receive them; if you allowed usage statistics, the events described
+<a href="#analytics">below</a> are sent separately. If you allowed them, Firebase also keeps its
+identifiers on your phone. Uninstalling the app deletes everything it stored on your phone, but
+not statistics Google has already received.</p>
 
 <h2 id="purchases">Purchases</h2>
 <p>The app is free to download, and the prologue is free to play. The
@@ -66,15 +77,20 @@ the payment, and we never receive or store your card number, billing address, na
 email or any other payment detail.</p>
 <p>To know whether the Full Voyage is unlocked, the app asks Google Play <strong>on
 your device</strong> whether your Google account owns it (for example when you open
-the game, buy, or tap Restore purchase). The answer stays on your phone: the app
-keeps only a small "owned / not owned" flag in its private storage so it can open
-the eastern waters offline. Nothing about the purchase is sent to us. Google's
+the game, buy, or tap Restore purchase). The app keeps an "owned / not owned" flag in its private storage so it can open
+the eastern waters offline, and, while a purchase is still being confirmed, a short record of
+it, including Google Play's code for that purchase. If you allowed usage statistics, the game
+also reports that a purchase was started, completed, restored or failed, and Google Analytics
+records the product, price and currency (see <a href="#analytics">Usage statistics</a>).</p>
+<p>Google Play Billing talks to Google Play whether or not you allowed usage statistics. Google's
+billing component may also send Google technical records of its own, such as whether a request
+worked or the connection failed; the game does not control these. Google's
 handling of the purchase is governed by the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; refunds and
 your purchase history are managed in your Google Play account.</p>
 <p><strong>Rating the game (Google Play In-App Review):</strong> after a good catch or a big
-sale, the game may ask Google Play to show its rating card; Google Play decides whether it
-appears, and the game is never told whether you rated it or what you wrote. Any rating goes
+sale, the game may ask Google Play to show its rating card, whether or not you allowed usage
+statistics; Google Play decides whether it appears, and the game is never told whether you rated it or what you wrote. Any rating goes
 to Google Play under your Google account.</p>
 
 <h2 id="analytics">Usage statistics (optional, from version 1.1.0)</h2>
@@ -83,14 +99,36 @@ pseudonymous usage statistics. <strong>Nothing is collected until you tap "Allow
 "No thanks" (or not answering) keeps it off, and nothing is stored to send later. You can
 change your answer any time in <em>Settings › Privacy › Usage statistics</em>.</p>
 <p>If you allow it, the game sends these events through <strong>Google Analytics for
-Firebase</strong>, a service run by Google: starting a game, tutorial steps, finishing the
-prologue, starting and ending a night, catching a fish or a legendary fish, unlocking an
-area, harbour restoration milestones, seeing the Full Voyage offer, starting, completing or
-failing the purchase, asking for a rating, and changing a setting. Each event carries only a few fixed labels
-(for example the night number in a range, or the kind of fish), never free text. Google
-Analytics also records a random <strong>app instance ID</strong> created for this install,
-your app version and basic device information (model, Android version, language, country
-derived from your network), which it uses to count how many installs do what.</p>
+Firebase</strong>, a service run by Google:</p>
+<ul>
+  <li><strong>Playing:</strong> starting or continuing a game, tutorial steps, finishing the
+      prologue, starting and ending a night (how it ended and roughly how many fish you caught),
+      catching a fish (its rarity, the area and whether it is new to you) or a legendary fish,
+      your first catch in an area, harbour restoration milestones, and the ending you choose.</li>
+  <li><strong>The Full Voyage offer:</strong> seeing the offer (where it opened, which night you
+      had reached, roughly how many minutes you had played, and whether you had already glimpsed
+      the eastern waters), how long it was open if you close it without buying, trying again
+      when the price does not load, and, from version 1.2.8, your answer if the game asks why you
+      cancelled a purchase, or that you skipped the question.</li>
+  <li><strong>The purchase:</strong> starting it, a payment still pending, completing or
+      restoring it, or a failure.</li>
+  <li><strong>Technical details when the price does not load or a purchase fails:</strong> the
+      step that failed, Google Play's result code, and, for the price, how long the game waited
+      for it. The game also notes when Google Play never confirmed how a purchase ended.</li>
+  <li><strong>Settings and rating:</strong> changing a setting and what you changed it to (for
+      example the language), and whether the rating card or the Google Play page was opened.</li>
+</ul>
+<p>Each event carries only a few fixed labels (for example the night number in a range, or the
+rarity of a fish) and, for the offer, a time in milliseconds; never free text.</p>
+<p>Google Analytics also records some events by itself: the first time the app is opened, the
+start of each session, time the app spends in the foreground, app updates and similar events such
+as an Android update or the app being uninstalled, and, when you buy the Full Voyage, the product,
+price and currency (not your payment details). It also records a random <strong>app instance
+ID</strong> created for this install, your app version, basic device information (model, Android
+version, language), how the app came to be installed (the Play install referrer), and an
+<strong>approximate location</strong> (country, region and city) that Google derives from your IP
+address. Firebase also uses a <strong>Firebase installation ID</strong>, a separate random ID for
+this install. These are used to count how many installs do what.</p>
 <p>It does <strong>not</strong> receive your name, email, phone number, precise location,
 advertising ID, payment details or your save file. Advertising and personalised-ads
 features are switched off, and the data is not used for ads. Statistics are pseudonymous:
@@ -98,7 +136,11 @@ we see totals and trends, not who you are. Data is sent encrypted (HTTPS). Googl
 it for us as a service provider under the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see also
 <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.
-Google Analytics keeps event data for up to 14 months and then deletes it.</p>
+Our Analytics settings let Google use aggregated, de-identified measurement data for modelling
+and benchmarking, and let Google technical support access the Analytics account when needed.
+Google Analytics keeps the data according to our retention settings: currently 2 months for
+event-level data and 14 months for user-level data. These settings do not limit standard
+aggregated reports, and the period for user-level data may restart when you play again.</p>
 <p>Turning the setting off stops collection on your device straight away. To ask us to
 delete statistics already collected from your install, email us; because they are
 pseudonymous we may need the app instance ID, which you can find by contacting us first.</p>
@@ -106,8 +148,8 @@ pseudonymous we may need the app instance ID, which you can find by contacting u
 <h2>Who the data is shared with</h2>
 <p>We do not sell data and do not share it with anyone for their own use. If you allowed
 usage statistics, they are processed by Google (Google Analytics for Firebase) on our
-behalf, as described above. The purchase is handled by Google Play, as described above.
-Otherwise the game sends nothing.</p>
+behalf, as described above. The purchase and any rating you give are handled by Google Play, as
+described above, whether or not you allowed usage statistics.</p>
 
 <h2>Children</h2>
 <p>This app is not directed to children. It is intended for teenagers and adults
@@ -131,7 +173,7 @@ version is released, and the date at the top is updated.</p>
 <hr>
 
 <h1 id="zh-hans">隐私政策 —— Dusk Fisher</h1>
-<p>最后更新：2026 年 12 月 7 日</p>
+<p>最后更新：2026 年 12 月 26 日</p>
 <h2>本政策涵盖哪一个 app、哪一位开发者</h2>
 <ul>
   <li><strong>App 名称：</strong>Dusk Fisher（在 Google Play 上的英文名称为 "Dusk Fisher: Horror Fishing"，原名 "Dusk Fisher: Creepy Fishing"；其他语言以 "Dusk Fisher" 上架，部分语言后接该语言的副标题）。本政策涵盖以上任一名称下的本 app。</li>
@@ -139,24 +181,44 @@ version is released, and the date at the top is updated.</p>
   <li><strong>开发者名称（Google Play 开发者账号）：</strong>yzyy，位于新加坡的个人开发者</li>
   <li><strong>联系邮箱：</strong><a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a></li>
 </ul>
-<p>Dusk Fisher 是一款可离线游玩的单机钓鱼游戏。<strong>游戏不收集任何个人数据</strong>；
-没有账号、没有广告、没有崩溃上报，不使用广告 ID，也没有自己的服务器。</p>
-<p><strong>使用统计（可选，1.1.0 起）：</strong>游戏会先询问你；<strong>只有点了「允许」</strong>才会通过 Google Analytics for Firebase
-发送化名的使用统计（开始游戏、教程步骤、完成序章、每晚开始与结束、钓到鱼、解锁海域、港口修复进度、看到完整航程介绍、购买开始/完成/失败、请求评分、更改设置），
-以及 Google Analytics 自动记录的随机 app 实例 ID、版本和基本设备信息。不包含姓名、邮箱、精确位置、广告 ID、付款信息或存档；
-不用于广告，以 HTTPS 加密传输，由 Google 作为服务提供方处理，数据最多保留 14 个月。
-选「不用了」或不回答即保持关闭；可随时在「设置 › 隐私 › 使用统计」中关闭。如需删除已收集的统计，请发邮件联系我们。</p>
+<p>Dusk Fisher 是一款可离线游玩的单机钓鱼游戏。<strong>游戏不收集你的姓名或邮箱，也没有账号</strong>；
+没有广告、没有崩溃上报、不跨 app 追踪，不使用广告 ID，也没有自己的服务器。只有在你允许后，游戏才会发送可选的化名使用统计，其中包括大致位置。</p>
+<p id="analytics-zh-hans"><strong>使用统计（可选，1.1.0 起）：</strong>首次打开时，游戏会先询问你；<strong>只有点了「允许」</strong>，才会通过 Google 运营的 Google Analytics for Firebase
+发送化名的使用统计。选「不用了」或不回答即保持关闭，也不会先存起来日后再发；可随时在「设置 › 隐私 › 使用统计」中更改，关闭后立即停止收集。允许后，游戏会发送：</p>
+<ul>
+  <li><strong>游玩情况：</strong>开始或继续游戏、教程步骤、完成序章、每晚的开始与结束（怎样结束、大约钓到几条鱼）、钓到鱼（稀有度、海域、是否第一次钓到）或传说鱼、在某片海域第一次钓到鱼、港口修复进度，以及你选择的结局。</li>
+  <li><strong>「完整航程」的购买页面：</strong>看到该页面（从哪里打开、玩到第几晚、大约玩了多少分钟、是否已经瞥见过东边的水域）；没有购买就关闭时，页面开了多久；价格加载失败后点了重试；以及从 1.2.8 版起，游戏询问你为什么取消购买时你选的答案，或你跳过了这个问题。</li>
+  <li><strong>购买：</strong>开始购买、付款待处理、完成或恢复购买、购买失败。</li>
+  <li><strong>价格加载失败或购买失败时的技术信息：</strong>出错的步骤、Google Play 返回的结果代码；如果是价格没有加载出来，还包括等待了多久。如果 Google Play 一直没有确认某次购买的结果，游戏也会记录这一情况。</li>
+  <li><strong>设置与评分：</strong>更改了哪项设置、改成了什么（例如语言），以及是否打开了评分卡片或 Google Play 页面。</li>
+</ul>
+<p>每个事件只带几个固定的标签（例如第几晚的区间、鱼的稀有度），与购买页面有关的事件还会带一个以毫秒计的时长，绝不包含自由输入的文字。</p>
+<p>Google Analytics 还会自动记录一些事件：首次打开 app、每次使用的开始、app 在前台的时长、app 更新，以及 Android 系统更新、卸载 app 等类似事件；购买「完整航程」时，还会记录商品、价格和币种（不含付款信息）。
+它也会记录为本次安装随机生成的 <strong>app 实例 ID</strong>、app 版本、基本设备信息（型号、Android 版本、语言）、安装来源（Play 安装引荐信息），以及 Google 根据你的 IP 地址推断的<strong>大致位置</strong>（国家、地区和城市）。
+Firebase 还会使用另一个随机标识：本次安装的 <strong>Firebase 安装 ID</strong>。这些信息用来统计有多少份安装做了什么。</p>
+<p>统计不包含姓名、邮箱、电话号码、精确位置、广告 ID、付款信息或存档；广告和个性化广告功能均已关闭，数据不用于广告。我们看到的是总数和趋势，而不是你是谁。
+数据以 HTTPS 加密传输，由 Google 作为服务提供方代我们处理，受 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>约束；另见
+<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用来自使用其服务的 app 的数据</a>。
+我们的 Analytics 设置允许 Google 将汇总并去标识化的衡量数据用于建模和基准比较，并允许 Google 技术支持在需要时访问 Analytics 账号。
+数据按我们的保留设置保存：目前事件级数据保留 2 个月，用户级数据保留 14 个月。这些设置不限制标准汇总报告；你再次游玩时，用户级数据的保留期可能重新计算。
+如需删除已收集的统计，请发邮件联系我们。</p>
 <p><strong>购买：</strong>序章免费。「完整航程」是可选的<strong>一次性购买</strong>（非订阅），
 由 <strong>Google Play 结算（Google Play Billing）</strong>处理：付款由 Google 完成，我们不会收到或保存你的卡号、账单地址、姓名等任何付款信息。
-是否已购买，由 app <strong>在你的设备上</strong>向 Google Play 查询；结果只以「已拥有 / 未拥有」标记保存在本机，不会发送给我们。
+是否已购买，由 app <strong>在你的设备上</strong>向 Google Play 查询（例如打开游戏、购买或点「恢复购买」时）；app 会在本机保存「已拥有 / 未拥有」标记，以便离线进入东边的水域；购买尚待确认时，还会暂存一份简短记录，其中包括 Google Play 给这笔购买的代码。
+如果你允许了使用统计，购买的开始、完成、恢复或失败，以及商品、价格和币种，也会如上文所述发送给 Google Analytics。
 退款与购买记录在你的 Google Play 账号中管理，受 <a href="https://policies.google.com/privacy">Google 隐私权政策</a>约束。</p>
-<p><strong>为游戏评分（Google Play 应用内评价）：</strong>钓到好鱼或卖出大单后，游戏可能请 Google Play 显示评分卡片；是否出现由 Google Play 决定，游戏也不会知道你是否评分、写了什么。评分会以你的 Google 账号提交给 Google Play。</p>
-<p><strong>权限：</strong>「振动」（触感反馈，可在设置中关闭）、「Google Play 结算」、「网络 / 网络状态」（供 Google Play 结算和可选的评分卡片连接 Google Play）。
-0.2.0 之前的版本只申请「振动」。游戏存档与设置只保存在你手机上本 app 的私有空间，卸载即全部删除。
-本 app 面向 13 岁以上用户，不属于「家庭」计划。</p>
+<p>无论你是否允许使用统计，Google Play 结算都会与 Google Play 通信。Google 的结算组件还可能向 Google 发送它自己的技术记录，例如请求是否成功、连接是否中断；这些不受游戏控制。</p>
+<p><strong>为游戏评分（Google Play 应用内评价）：</strong>钓到好鱼或卖出大单后，无论你是否允许使用统计，游戏都可能请 Google Play 显示评分卡片；是否出现由 Google Play 决定，游戏也不会知道你是否评分、写了什么。评分会以你的 Google 账号提交给 Google Play。</p>
+<p><strong>权限：</strong>「振动」（触感反馈，可在设置中关闭）、「Google Play 结算」（用于购买）、「网络 / 网络状态」（用于连接 Google Play，以及在你允许使用统计后连接 Google Analytics）。
+Google Analytics for Firebase 另加「防止休眠」（把一批统计发送完）和读取「Play 安装引荐信息」（app 的安装来源）。app 还声明了一项内部权限 <code>com.yzy.duskfisher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>，只用来保护 app 自身的内部消息，不能用来读取个人数据。
+游戏不申请位置、相机、麦克风、通讯录或存储权限。0.2.0 之前的版本只申请「振动」。</p>
+<p><strong>手机上保存了什么：</strong>游戏存档与设置（包括你对使用统计的选择）只保存在你手机上本 app 的私有空间，其他 app 无法读取；游戏不会上传这些文件，我们也不会收到。如果你允许了使用统计，Firebase 也会在手机上保存它的标识。卸载会删除 app 存在手机上的全部内容，但不会删除 Google 已收到的统计。</p>
+<p><strong>数据与谁共享：</strong>我们不出售数据，也不把数据交给任何人供其自用。你允许的使用统计由 Google 代我们处理；购买和你提交的评分由 Google Play 处理，与你是否允许使用统计无关。</p>
+<p><strong>儿童：</strong>本 app 不以儿童为对象，面向 13 岁以上用户，不属于「家庭」计划，也不会在知情的情况下收集儿童的个人信息。</p>
+<p><strong>政策变更：</strong>如果 app 处理的数据有变化，本页会在该版本发布前更新，顶部的日期也会随之更新。</p>
 
 <h1 id="zh-hant">隱私權政策 —— Dusk Fisher</h1>
-<p>最後更新：2026 年 12 月 7 日</p>
+<p>最後更新：2026 年 12 月 26 日</p>
 <h2>本政策涵蓋哪一個 app、哪一位開發者</h2>
 <ul>
   <li><strong>App 名稱：</strong>Dusk Fisher（在 Google Play 上的英文名稱為 "Dusk Fisher: Horror Fishing"，原名 "Dusk Fisher: Creepy Fishing"；其他語言以 "Dusk Fisher" 上架，部分語言後接該語言的副標題）。本政策涵蓋以上任一名稱下的本 app。</li>
@@ -164,18 +226,38 @@ version is released, and the date at the top is updated.</p>
   <li><strong>開發者名稱（Google Play 開發者帳號）：</strong>yzyy，位於新加坡的個人開發者</li>
   <li><strong>聯絡信箱：</strong><a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a></li>
 </ul>
-<p>Dusk Fisher 是一款可離線遊玩的單機釣魚遊戲。<strong>遊戲不蒐集任何個人資料</strong>；
-沒有帳號、沒有廣告、沒有當機回報，不使用廣告 ID，也沒有自己的伺服器。</p>
-<p><strong>使用統計（選用，1.1.0 起）：</strong>遊戲會先詢問你；<strong>只有點了「允許」</strong>才會透過 Google Analytics for Firebase
-傳送化名的使用統計（開始遊戲、教學步驟、完成序章、每晚開始與結束、釣到魚、解鎖海域、港口修復進度、看到完整航程介紹、購買開始／完成／失敗、請求評分、變更設定），
-以及 Google Analytics 自動記錄的隨機 app 執行個體 ID、版本和基本裝置資訊。不包含姓名、電子郵件、精確位置、廣告 ID、付款資料或存檔；
-不用於廣告，以 HTTPS 加密傳輸，由 Google 作為服務供應商處理，資料最多保留 14 個月。
-選「不用了」或不回答即維持關閉；可隨時在「設定 › 隱私 › 使用統計」中關閉。如需刪除已蒐集的統計，請來信聯絡我們。</p>
+<p>Dusk Fisher 是一款可離線遊玩的單機釣魚遊戲。<strong>遊戲不蒐集你的姓名或電子郵件，也沒有帳號</strong>；
+沒有廣告、沒有當機回報、不跨 app 追蹤，不使用廣告 ID，也沒有自己的伺服器。只有在你允許後，遊戲才會傳送選用的化名使用統計，其中包括概略位置。</p>
+<p id="analytics-zh-hant"><strong>使用統計（選用，1.1.0 起）：</strong>第一次開啟時，遊戲會先詢問你；<strong>只有點了「允許」</strong>，才會透過 Google 營運的 Google Analytics for Firebase
+傳送化名的使用統計。選「不用了」或不回答即維持關閉，也不會先存起來留待日後傳送；可隨時在「設定 › 隱私 › 使用統計」中變更，關閉後立即停止蒐集。允許後，遊戲會傳送：</p>
+<ul>
+  <li><strong>遊玩情況：</strong>開始或繼續遊戲、教學步驟、完成序章、每晚的開始與結束（如何結束、大約釣到幾條魚）、釣到魚（稀有度、海域、是否第一次釣到）或傳說魚、在某片海域第一次釣到魚、港口修復進度，以及你選擇的結局。</li>
+  <li><strong>「完整航程」的購買頁面：</strong>看到該頁面（從哪裡開啟、玩到第幾晚、大約玩了多少分鐘、是否已經瞥見過東邊的水域）；沒有購買就關閉時，頁面開了多久；價格載入失敗後點了重試；以及自 1.2.8 版起，遊戲詢問你為什麼取消購買時你選的答案，或你略過了這個問題。</li>
+  <li><strong>購買：</strong>開始購買、付款待處理、完成或恢復購買、購買失敗。</li>
+  <li><strong>價格載入失敗或購買失敗時的技術資訊：</strong>出錯的步驟、Google Play 傳回的結果代碼；如果是價格沒有載入，還包括等了多久。如果 Google Play 一直沒有確認某次購買的結果，遊戲也會記錄這個情況。</li>
+  <li><strong>設定與評分：</strong>變更了哪項設定、改成什麼（例如語言），以及是否開啟了評分卡片或 Google Play 頁面。</li>
+</ul>
+<p>每個事件只帶有幾個固定的標籤（例如第幾晚的區間、魚的稀有度），與購買頁面有關的事件還會帶有一個以毫秒計的時間長度，絕不包含自由輸入的文字。</p>
+<p>Google Analytics 也會自動記錄一些事件：第一次開啟 app、每次使用的開始、app 在前景的時間、app 更新，以及 Android 系統更新、解除安裝 app 等類似事件；購買「完整航程」時，還會記錄商品、價格和幣別（不含付款資料）。
+它也會記錄為這次安裝隨機產生的 <strong>app 執行個體 ID</strong>、app 版本、基本裝置資訊（型號、Android 版本、語言）、安裝來源（Play 安裝參照資訊），以及 Google 根據你的 IP 位址推測的<strong>概略位置</strong>（國家、地區和城市）。
+Firebase 還會使用另一個隨機識別碼：這次安裝的 <strong>Firebase 安裝 ID</strong>。這些資訊用來統計有多少份安裝做了什麼。</p>
+<p>統計不包含姓名、電子郵件、電話號碼、精確位置、廣告 ID、付款資料或存檔；廣告和個人化廣告功能皆已關閉，資料不用於廣告。我們看到的是總數和趨勢，而不是你是誰。
+資料以 HTTPS 加密傳輸，由 Google 作為服務供應商代我們處理，受 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>約束；另請參閱
+<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用來自採用其服務的 app 的資料</a>。
+我們的 Analytics 設定允許 Google 將彙整並去識別化的評估資料用於建立模型和基準比較，也允許 Google 技術支援人員在需要時存取 Analytics 帳戶。
+資料依我們的保留設定保存：目前事件層級資料保留 2 個月，使用者層級資料保留 14 個月。這些設定不限制標準彙整報表；你再次遊玩時，使用者層級資料的保留期限可能重新計算。
+如需刪除已蒐集的統計，請來信聯絡我們。</p>
 <p><strong>購買：</strong>序章免費。「完整航程」是可選的<strong>一次性購買</strong>（非訂閱），
 由 <strong>Google Play 結帳（Google Play Billing）</strong>處理：付款由 Google 完成，我們不會收到或儲存你的卡號、帳單地址、姓名等任何付款資料。
-是否已購買，由 app <strong>在你的裝置上</strong>向 Google Play 查詢；結果只以「已擁有／未擁有」標記儲存在本機，不會傳送給我們。
+是否已購買，由 app <strong>在你的裝置上</strong>向 Google Play 查詢（例如開啟遊戲、購買或點「恢復購買」時）；app 會在本機儲存「已擁有／未擁有」標記，讓你離線時也能進入東邊的水域；購買尚待確認時，還會暫存一份簡短紀錄，其中包括 Google Play 給這筆購買的代碼。
+如果你允許了使用統計，購買的開始、完成、恢復或失敗，以及商品、價格和幣別，也會如上文所述傳送給 Google Analytics。
 退款與購買紀錄在你的 Google Play 帳戶中管理，受 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>約束。</p>
-<p><strong>為遊戲評分（Google Play 應用程式內評論）：</strong>釣到好魚或賣出大單後，遊戲可能請 Google Play 顯示評分卡片；是否出現由 Google Play 決定，遊戲也不會知道你是否評分、寫了什麼。評分會以你的 Google 帳戶提交給 Google Play。</p>
-<p><strong>權限：</strong>「震動」（觸感回饋，可在設定中關閉）、「Google Play 結帳」、「網路／網路狀態」（供 Google Play 結帳和選用的評分卡片連線 Google Play）。
-0.2.0 之前的版本只要求「震動」。遊戲存檔與設定只存在你手機上本 app 的私有空間，解除安裝即全部刪除。
-本 app 適用對象為 13 歲以上，不屬於「兒童與家庭」計畫。</p>
+<p>無論你是否允許使用統計，Google Play 結帳都會與 Google Play 連線。Google 的結帳元件還可能向 Google 傳送它自己的技術紀錄，例如要求是否成功、連線是否中斷；這些不受遊戲控制。</p>
+<p><strong>為遊戲評分（Google Play 應用程式內評論）：</strong>釣到好魚或賣出大單後，無論你是否允許使用統計，遊戲都可能請 Google Play 顯示評分卡片；是否出現由 Google Play 決定，遊戲也不會知道你是否評分、寫了什麼。評分會以你的 Google 帳戶提交給 Google Play。</p>
+<p><strong>權限：</strong>「震動」（觸感回饋，可在設定中關閉）、「Google Play 結帳」（用於購買）、「網路／網路狀態」（用於連線 Google Play，以及在你允許使用統計後連線 Google Analytics）。
+Google Analytics for Firebase 另外加入「防止休眠」（把一批統計傳送完）和讀取「Play 安裝參照資訊」（app 的安裝來源）。app 還宣告了一項內部權限 <code>com.yzy.duskfisher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>，只用來保護 app 本身的內部訊息，無法用來讀取個人資料。
+遊戲不要求位置、相機、麥克風、聯絡人或儲存空間權限。0.2.0 之前的版本只要求「震動」。</p>
+<p><strong>手機上儲存了什麼：</strong>遊戲存檔與設定（包括你對使用統計的選擇）只存在你手機上本 app 的私有空間，其他 app 無法讀取；遊戲不會上傳這些檔案，我們也不會收到。如果你允許了使用統計，Firebase 也會在手機上儲存它的識別碼。解除安裝會刪除 app 存在手機上的所有內容，但不會刪除 Google 已收到的統計。</p>
+<p><strong>資料與誰分享：</strong>我們不出售資料，也不把資料交給任何人自行使用。你允許的使用統計由 Google 代我們處理；購買和你提交的評分由 Google Play 處理，與你是否允許使用統計無關。</p>
+<p><strong>兒童：</strong>本 app 不以兒童為對象，適用對象為 13 歲以上，不屬於「兒童與家庭」計畫，也不會在知情的情況下蒐集兒童的個人資訊。</p>
+<p><strong>政策變更：</strong>如果 app 處理的資料有變動，本頁會在該版本發布前更新，頁首的日期也會一併更新。</p>
