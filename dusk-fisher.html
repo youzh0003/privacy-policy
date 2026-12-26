@@ -65,7 +65,7 @@ includes your game progress: your boat, upgrades, money, the fish in your hold,
 your journal, the notes you have found and how long you have played. It also keeps a few
 counters and times used to decide when to ask for a rating (such as how often and on how many
 days you opened the game, when it last asked, and whether it last closed unexpectedly), whether
-it already asked why you cancelled a purchase, and the purchase record described under
+it already asked why you cancelled a purchase (from version 1.2.8), and the purchase record described under
 <a href="#purchases">Purchases</a>. The game does not upload these files, and we
 do not receive them; if you allowed usage statistics, the events described
 <a href="#analytics">below</a> are sent separately. If you allowed them, Firebase also keeps its
@@ -220,7 +220,7 @@ Google Analytics 将事件级数据保留 2 个月，用户级数据保留 14 �
 <p><strong>权限：</strong>「震动」（触感反馈，可在设置中关闭）、「Google Play 结算」（用于购买）、「网络 / 网络状态」（用于连接 Google Play，以及在你允许使用统计后连接 Google Analytics）。
 Google Analytics for Firebase 另加「防止休眠」（把一批统计发送完）和读取「Play 安装引荐信息」（app 的安装来源）。app 还声明了一项内部权限 <code>com.yzy.duskfisher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>，只用来保护 app 自身的内部消息，不能用来读取个人数据。
 游戏不申请位置、相机、麦克风、通讯录或存储权限。0.2.0 之前的版本只申请「震动」。</p>
-<p><strong>手机上保存了什么：</strong>以下内容保存在本 app 的私有空间，其他 app 无法读取：游戏进度（船、升级、金钱、鱼舱里的鱼、图鉴、找到的笔记和游玩时长）；设置（语言、音量、震动、减少动态效果、帧率，以及你对使用统计的选择）；用来决定何时请你评分的几项计数和时间（例如打开过几次、在几天里打开过、上次询问的时间、上次是否意外关闭）；是否已经问过你为什么取消购买；以及「购买」一段所说的购买记录。游戏不会上传这些文件，我们也不会收到。如果你允许了使用统计，Firebase 也会在手机上保存它的标识。卸载会删除 app 存在手机上的内容，但不会删除 Google 已收到的统计。</p>
+<p><strong>手机上保存了什么：</strong>以下内容保存在本 app 的私有空间，其他 app 无法读取：游戏进度（船、升级、金钱、鱼舱里的鱼、图鉴、找到的笔记和游玩时长）；设置（语言、音量、震动、减少动态效果、帧率，以及你对使用统计的选择）；用来决定何时请你评分的几项计数和时间（例如打开过几次、在几天里打开过、上次询问的时间、上次是否意外关闭）；是否已经问过你为什么取消购买（1.2.8 版起）；以及「购买」一段所说的购买记录。游戏不会上传这些文件，我们也不会收到。如果你允许了使用统计，Firebase 也会在手机上保存它的标识。卸载会删除 app 存在手机上的内容，但不会删除 Google 已收到的统计。</p>
 <p><strong>数据与谁共享：</strong>我们不出售你的数据，也不会把数据提供给广告商。如果你允许了使用统计，Google 会收到这些数据，用途如上文所述，包括以汇总形式用于建模和基准比较。购买和你提交的评分由 Google Play 处理，与你是否允许使用统计无关。</p>
 <p><strong>儿童：</strong>本 app 不以儿童为对象，面向 13 岁以上用户，不属于「家庭」计划，也不会在知情的情况下收集儿童的个人信息；使用统计是可选的，经假名化处理，未经允许不会开启。</p>
 <p><strong>政策变更：</strong>如果 app 处理的数据有变化，我们会更新本页和顶部的日期。</p>
@@ -265,7 +265,7 @@ Google Analytics 會將事件層級資料保留 2 個月，使用者層級資料
 <p><strong>權限：</strong>「震動」（觸感回饋，可在設定中關閉）、「Google Play 帳款服務」（用於購買）、「網路／網路狀態」（用於連線 Google Play，以及在你允許使用統計後連線 Google Analytics）。
 Google Analytics for Firebase 另外加入「防止休眠」（把一批統計傳送完）和讀取「Play 安裝參照資訊」（app 的安裝來源）。app 還宣告了一項內部權限 <code>com.yzy.duskfisher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>，只用來保護 app 本身的內部訊息，無法用來讀取個人資料。
 遊戲不要求位置、相機、麥克風、聯絡人或儲存空間權限。0.2.0 之前的版本只要求「震動」。</p>
-<p><strong>手機上儲存了什麼：</strong>以下內容儲存在本 app 的私有空間，其他 app 無法讀取：遊戲進度（船、升級、金錢、魚艙裡的魚、圖鑑、找到的筆記和遊玩時間）；設定（語言、音量、震動、減少動態效果、幀率，以及你對使用統計的選擇）；用來決定何時請你評分的幾項計數和時間（例如開啟過幾次、在幾天裡開啟過、上次詢問的時間、上次是否意外關閉）；是否已經問過你為什麼取消購買；以及「購買」一段所說的購買紀錄。遊戲不會上傳這些檔案，我們也不會收到。如果你允許了使用統計，Firebase 也會在手機上儲存它的識別碼。解除安裝會刪除 app 存在手機上的內容，但不會刪除 Google 已收到的統計。</p>
+<p><strong>手機上儲存了什麼：</strong>以下內容儲存在本 app 的私有空間，其他 app 無法讀取：遊戲進度（船、升級、金錢、魚艙裡的魚、圖鑑、找到的筆記和遊玩時間）；設定（語言、音量、震動、減少動態效果、幀率，以及你對使用統計的選擇）；用來決定何時請你評分的幾項計數和時間（例如開啟過幾次、在幾天裡開啟過、上次詢問的時間、上次是否意外關閉）；是否已經問過你為什麼取消購買（1.2.8 版起）；以及「購買」一段所說的購買紀錄。遊戲不會上傳這些檔案，我們也不會收到。如果你允許了使用統計，Firebase 也會在手機上儲存它的識別碼。解除安裝會刪除 app 存在手機上的內容，但不會刪除 Google 已收到的統計。</p>
 <p><strong>資料與誰分享：</strong>我們不會出售你的資料，也不會把資料提供給廣告商。如果你允許了使用統計，Google 會收到這些資料，用途如上文所述，包括以彙整形式用於建立模型和基準比較。購買和你提交的評分由 Google Play 處理，與你是否允許使用統計無關。</p>
 <p><strong>兒童：</strong>本 app 不以兒童為對象，適用對象為 13 歲以上，不屬於「兒童與家庭」計畫，也不會在知情的情況下蒐集兒童的個人資訊；使用統計可自由選擇，經假名化處理，未經允許不會開啟。</p>
 <p><strong>政策變更：</strong>如果 app 處理的資料有變動，我們會更新本頁和頁首的日期。</p>
