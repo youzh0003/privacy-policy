@@ -32,8 +32,8 @@ developer based in Singapore ("we", "us").</p>
   <li>The app has no permission to browse your storage or your photo library,
       and no camera permission. It can only ever see the specific files you pick
       in the system file picker, the photos you pick in the system photo picker,
-      the files you send to it from another app, and photos you take with your
-      camera app from the Images tool.</li>
+      the files you send to it from another app, photos you take with your
+      camera app from the Images tool, and a folder you choose to save into.</li>
   <li>There are no ads, and the app does not collect an advertising ID.</li>
   <li>The app does send crash reports and basic usage counts so it can be fixed
       and improved. These are tied to a random installation identifier, so they
@@ -62,29 +62,39 @@ crashes or is closed by the system — anything else left behind is deleted the
 next time the app starts; for photos taken from Images, that start-up clean-up
 removes leftovers whose last change is more than an hour old, so that a photo
 your camera app may still be saving is not removed.</p>
-<p>The file you pick is never modified — every tool writes a new document and
-leaves the original exactly as it was.</p>
+<p>Every tool writes a new document. Your original is not changed.</p>
 <p>Your documents, their names and their contents are never sent to us, never
-included in crash reports or usage counts, and never shared with any third
-party.</p>
+included in crash reports or usage counts, and we never share them with any third
+party. If you share a result, open it in another app or save it to a cloud
+folder, the app or service you chose receives that file.</p>
 
 <h2>Passwords</h2>
 <p>A password you type — to open a protected PDF, or to protect a new copy — is
-held in memory only for as long as it is needed for that operation. It is never
+held in memory only while you are working on that file. It is never
 written to storage, never included in crash reports or usage counts, never
 written to system logs, and never sent anywhere.</p>
-<p>The app can only remove a password that you supply yourself. It does not
-attempt to guess, recover or bypass a password it was not given.</p>
+<p>If a PDF needs a password to open, you have to type it. The app never tries to
+guess or crack it.</p>
+<p>Some PDFs open without a password but carry restrictions, for example on
+printing or copying, set with a separate owner password. For such a file,
+"Remove the password" in the Password tool saves a copy without the restrictions
+and does not ask for the owner password. Copies made by other tools, such as Merge, Split
+and Compress, do not carry over the original's password or restrictions either.</p>
 
 <h2>Crash reports and usage counts</h2>
 <p>Unless you switch it off, the app sends:</p>
 <ul>
   <li><strong>Crash reports</strong> — the technical details of a failure, such
       as the stack trace and the state of the device at the time.</li>
-  <li><strong>Usage counts</strong> — which tool was opened, whether it
-      finished, how many files it was given, and if it failed, which of the
-      app's own error categories applied. These are counts and fixed labels;
-      the app provides no way for a file name or path to be recorded.</li>
+  <li><strong>Usage counts</strong> — which tool was opened and from where (for
+      example Home or a share), which steps you took in it (such as picking a
+      file or saving), whether a file could be used, needed a password or had no
+      form fields, whether the tool finished, how many files, images, pages or
+      form entries it handled, and if something failed or was refused, which of
+      the app's own categories applied. For Compress they can include roughly
+      how much smaller the file became, as one of four percentage ranges. These are counts and fixed labels;
+      the app provides no way for a file name or path to be recorded. Google's
+      software also records by itself when the app is opened and used.</li>
   <li><strong>Purchase events</strong>, sent to Google Analytics for Firebase as
       part of the usage counts:
       <ul>
@@ -112,17 +122,24 @@ and switch off "Send crash reports and usage counts". Turning it off stops
 collection immediately, for both crash reports and usage counts.</p>
 
 <h2>Network use</h2>
-<p>The app itself uses the network only to send the crash reports and usage
-counts described above and to confirm a purchase with Google Play. If you post
+<p>The app uses the network only through the Google software listed below: Firebase
+sends the crash reports and usage counts described above, and Google Play provides
+the price, handles the purchase and confirms whether you own Pro. If you post
 a rating or review in Google Play's rating card, Google Play sends it, not the
-app. Your documents are never sent over the network. The app works fully offline —
-every tool continues to work with no connection at all.</p>
+app. The app never sends your documents over the network. The tools work with no
+connection at all; buying or restoring Pro needs one.</p>
+<p>If backup is switched on in your phone's settings, Android may include some of
+the app's settings, such as the reporting switch, in your own Google backup. Your
+documents, the working copies, the recent files list and your Pro status are not
+included.</p>
 
 <h2>Purchases</h2>
 <p>The one-time Pro unlock is sold through Google Play. Google processes the
 payment and we never receive or store your payment details. Whether you own the
 unlock is stored on your device and re-checked with Google Play, so it can be
-restored if you reinstall the app.</p>
+restored if you reinstall the app. The app does not store an order number or
+receipt. The purchase events it sends are listed under "Crash reports and usage
+counts".</p>
 
 <h2>Advertising</h2>
 <p>The app contains no advertising, and no advertising SDK. The Android
@@ -141,8 +158,12 @@ Google's own privacy policy:</p>
       and operating system version. Like any internet service, it also sees the
       IP address your device connects from, and Google derives an approximate
       location (typically city or region level) from it. The app itself has no
-      location permission and cannot read your actual location.</li>
-  <li><strong>Google Play Billing</strong> — the one-time Pro purchase.</li>
+      location permission and cannot read your actual location. Google
+      Analytics also reads from Google Play how the app came to be installed (the
+      Play install referrer), such as the link or campaign the install came from; the app's
+      own code does not use this.</li>
+  <li><strong>Google Play Billing</strong> — the one-time Pro purchase, made with
+      your Google account in Google Play's own purchase screen.</li>
   <li><strong>Google Play In-App Review</strong> — after you have saved a
       result, the app may ask Google Play to show its rating card, at most once
       every 90 days; Google Play decides whether the card actually appears. The
@@ -151,9 +172,12 @@ Google's own privacy policy:</p>
       privacy policy. The app is never told whether you rated it, what rating
       you gave or what you wrote. "Rate this app" in the About screen simply
       opens the app's Google Play page. The app records a usage count when the
-      card is requested (<code>review_asked</code>) and when "Rate this app" is
-      tapped (<code>rate_app_tapped</code>), with no other details, and only
-      while crash reports and usage counts are switched on.</li>
+      card is requested (<code>review_asked</code>), with one label saying whether
+      that was after your first saved result or a later one, and when "Rate this
+      app" is tapped (<code>rate_app_tapped</code>), with no other details. Both
+      are sent only while crash reports and usage counts are switched on. To time
+      the request, the app keeps on your phone how many results you have saved,
+      on how many days, the last day you saved one, and when it last asked.</li>
 </ul>
 <p>See <a href="https://policies.google.com/privacy">Google's Privacy
 Policy</a> for how Google handles this data.</p>
@@ -171,7 +195,10 @@ documents or photos: its only copies are the temporary working copies, unsaved
 compressed copies and camera photos described under "Your documents", which it deletes as described
 there. Unless you switch off "Remember recent files" in the About screen, the app
 remembers the names and locations of up to eight recently used files, on your
-device only, so you can reopen them; switching it off clears that list.</p>
+device only, so you can reopen them; switching it off clears that list. The app
+also remembers, on your device only, your tool settings, the folder you last
+opened a file from and where you last saved one, so that opening and saving start
+there.</p>
 
 <h2>Children</h2>
 <p>The app is a general-audience utility and is not directed at children under
