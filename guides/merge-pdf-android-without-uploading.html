@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>How to Merge PDFs on Android Without Uploading Them</title>
+<meta name="description" content="Join PDF files on an Android phone without sending them to a server: a web page that needs no app, Google's scanner for paper, and free offline apps. What each can and cannot do.">
+<link rel="canonical" href="https://youzh0003.github.io/privacy-policy/guides/merge-pdf-android-without-uploading.html">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1f1f1c; --muted: #5d5b55; --line: #dedbd2;
+    --accent: #1f5f8b; --note: #f1eee6; --on-accent: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --fg: #ecebe6; --muted: #a9a69d; --line: #3a3934;
+            --accent: #7fb5dc; --note: #23221f; --on-accent: #10202c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         overflow-wrap: break-word; }
+  main { max-width: 46rem; margin: 0 auto; padding: 20px 16px 64px; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .7rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.2rem 0 .6rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.08rem; margin: 1.4rem 0 .3rem; }
+  p { margin: .7rem 0; }
+  a { color: var(--accent); }
+  .small, figcaption { color: var(--muted); font-size: .92rem; }
+  .short { background: var(--note); border-radius: 8px; padding: .8rem 1rem; margin: 0 0 1rem; font-size: 1rem; line-height: 1.45; }
+  .short div + div { margin-top: .5rem; }
+  .short dt { display: inline; font-weight: 700; }
+  .short dd { display: inline; margin: 0; }
+  ol, ul { padding-left: 1.4rem; }
+  li { margin: .35rem 0; }
+  figure { margin: 1.2rem 0; }
+  figure img { display: block; width: 100%; max-width: 20rem; height: auto; border: 1px solid var(--line); border-radius: 10px; }
+  figcaption { margin-top: .4rem; }
+  .button { display: inline-block; background: var(--accent); color: var(--on-accent); font-weight: 600;
+            text-decoration: none; padding: .65rem 1.1rem; border-radius: 8px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can Google Drive or Files by Google merge PDFs?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We found no such feature in Google's help. The page on <a href=\"https://support.google.com/files/answer/15949407\">PDFs in Files by Google<\/a> covers opening, marking up and printing. Google Drive can <a href=\"https://support.google.com/drive/answer/9463834?co=GENIE.Platform%3DAndroid\">fill in forms<\/a> and <a href=\"https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid\">scan paper<\/a>."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are my PDFs uploaded when I merge them in Offline PDF Toolkit?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. The files are joined on your phone. You can check: save the PDFs on the phone, turn on airplane mode, then merge them. The app does send crash reports and usage counts when you are online, unless you <a href=\"https://youzh0003.github.io/privacy-policy/guides/merge-pdf-android-without-uploading.html#sent\">turn that off<\/a>. It is closed source."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I put photos and PDFs in one file?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, in two steps in our app, both free. Make a PDF from the photos with <strong>Images to PDF<\/strong>, then merge it with the others."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I merge only some of the pages?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. In our app, save the pages you want with <strong>Split or extract pages<\/strong>, then merge those files. Both are free. Extracted pages do not keep form fields or bookmarks. BentoPDF lets you type the page numbers next to each file."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "The merged PDF is too big to send. What now?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our app can compress it and show you the new size for free, but saving the smaller copy needs the one-time payment. BentoPDF and PDF Plain and Simple list free compression. It helps most with PDFs full of pictures."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<main>
+
+<h1>How to merge PDFs on Android without uploading them</h1>
+
+<dl class="short">
+  <div><dt>Built in:</dt> <dd>we found no merge tool in Google's own Files or Drive app.</dd></div>
+  <div><dt>No app:</dt> <dd>open <a href="#browser">BentoPDF</a> in your browser. It joins the files on your phone.</dd></div>
+  <div><dt>Still on paper:</dt> <dd><a href="#paper">scan all pages at once</a> with Files by Google. You get one PDF.</dd></div>
+  <div><dt>With no internet:</dt> <dd>use <a href="#app">our app</a> or <a href="#others">another offline app</a>. Merging is free in all three we list.</dd></div>
+  <div><dt>Our app cannot</dt> <dd>sign PDFs, or keep a digital signature when it merges.</dd></div>
+</dl>
+
+<p class="small">Our app is <em>Offline PDF Toolkit</em>; we make it and publish this page. Checked January 1, 2027.</p>
+
+<h2 id="browser">Without an app: in your browser</h2>
+<p>Many merge sites send your files to their server. <a href="https://www.bentopdf.com/merge-pdf">BentoPDF</a> is a free, <a href="https://github.com/alam00000/bentopdf">open-source</a> page that does the work inside your browser.</p>
+<ol>
+  <li>Open <a href="https://www.bentopdf.com/merge-pdf">bentopdf.com/merge-pdf</a>.</li>
+  <li>Tap the box and pick your PDFs.</li>
+  <li>Drag them into order.</li>
+  <li>Tap <strong>Merge PDFs</strong>. The new file downloads.</li>
+</ol>
+<p>We joined two test files there on January 1, 2027, in a computer browser set to phone size, and saw no file being sent. We did not try it on a phone. The page needs internet to load.</p>
+
+<h2 id="paper">With Google's app: paper, or a ZIP</h2>
+<p><strong>If the pages are still on paper</strong>, you do not need to merge anything. In Files by Google, tap <strong>Scan</strong>, take the first page, tap <strong>Add</strong> for each further page, then <strong>Done</strong>. It <a href="https://support.google.com/files/answer/15598575">saves one PDF</a> in the Scanned folder.</p>
+<p><strong>If one attachment is enough</strong> and it need not be a PDF, Files by Google can <a href="https://support.google.com/files/answer/15679548">pack several files into a ZIP</a>: select them, then <strong>More</strong> → <strong>Compress</strong>.</p>
+
+<h2 id="app">Offline, with Offline PDF Toolkit</h2>
+<ol>
+  <li>Open the app and tap <strong>Merge PDFs</strong>.</li>
+  <li>Pick your files. Long-press the first one to select several.</li>
+  <li>Put them in order with the arrows.</li>
+  <li>Tap <strong>Merge into one PDF</strong>. The first time, choose a folder to save in.</li>
+  <li>Tap <strong>Share</strong> to send the new file.</li>
+</ol>
+<p>Your original files stay as they are.</p>
+
+<figure>
+  <img src="img/pdf-merged-airplane-mode.webp" width="720" height="800" loading="lazy" alt="Merge PDFs screen in airplane mode: A.pdf with 4 pages and B.pdf with 3 pages, then Saved A + B.pdf, 7 pages, with Open, Share, Continue with and Done.">
+  <figcaption>Two test files merged in airplane mode (version 0.5.20, on an emulator; lower part cut off).</figcaption>
+</figure>
+
+<h3>What it cannot do</h3>
+<ul>
+  <li>Keep a digital signature. Merging makes a new document; the app warns you first.</li>
+  <li>Sign a PDF, or type on one that has no form fields.</li>
+  <li>Open a locked PDF without its password. The merged file has no password; you can add one afterwards, free.</li>
+  <li>Promise that every form still works. Fields carry over, but some may not work as before.</li>
+  <li>Take a file over 500 MB, or more than 50 files in one pick.</li>
+</ul>
+
+<h3 id="sent">What the app sends</h3>
+<p>Not your PDFs, their names or what is in them. It does send crash reports and usage counts to Google's Firebase, tied to a random installation ID: for example which tool you opened, how many files you picked, whether it worked, and purchase events. Google also sees your phone model and works out a rough location from the internet address. This is on until you turn it off in <strong>About</strong> → <strong>Send crash reports and usage counts</strong>. More in the <a href="../offline-pdf-toolkit.html">privacy policy</a>.</p>
+<p>If you pick a file from a cloud folder, or save to one, that cloud service handles it as usual.</p>
+
+<h3>What is free</h3>
+<ul>
+  <li><strong>Free:</strong> merge, split or extract pages, organize pages, images to PDF, password, fill form, bookmarks. No account, no ads.</li>
+  <li><strong>One payment, no subscription:</strong> saving a compressed PDF (trying it is free), exporting pages as images, and changing many PDFs at once. Google Play shows the price first.</li>
+</ul>
+<p><a class="button" href="https://play.google.com/store/apps/details?id=com.yzy.offlinepdftoolkit&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=merge_pdf_guide&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dmerge_pdf_guide">Get it on Google Play</a></p>
+<p class="small">Android 8 or newer.</p>
+
+<h2 id="others">Other offline apps</h2>
+<p>Both say they have no internet permission, which ours does have. We read their own descriptions; we did not test them.</p>
+<ul>
+  <li><strong><a href="https://play.google.com/store/apps/details?id=com.noadspdf">PDF Plain and Simple</a></strong> (Google Play): merge, split, compress, fill forms, and stamp a saved signature. All tools free, with optional tips.</li>
+  <li><strong><a href="https://f-droid.org/packages/com.paperknifeplus.app/">PaperKnife+</a></strong> (F-Droid): merge, split, passwords, images to PDF. Free and open source.</li>
+</ul>
+
+<h2 id="questions">Questions</h2>
+<h3 id="drive">Can Google Drive or Files by Google merge PDFs?</h3>
+<p>We found no such feature in Google's help. The page on <a href="https://support.google.com/files/answer/15949407">PDFs in Files by Google</a> covers opening, marking up and printing. Google Drive can <a href="https://support.google.com/drive/answer/9463834?co=GENIE.Platform%3DAndroid">fill in forms</a> and <a href="https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid">scan paper</a>.</p>
+<h3 id="upload">Are my PDFs uploaded when I merge them in Offline PDF Toolkit?</h3>
+<p>No. The files are joined on your phone. You can check: save the PDFs on the phone, turn on airplane mode, then merge them. The app does send crash reports and usage counts when you are online, unless you <a href="#sent">turn that off</a>. It is closed source.</p>
+<h3 id="photos">Can I put photos and PDFs in one file?</h3>
+<p>Yes, in two steps in our app, both free. Make a PDF from the photos with <strong>Images to PDF</strong>, then merge it with the others.</p>
+<h3 id="pages">Can I merge only some of the pages?</h3>
+<p>Yes. In our app, save the pages you want with <strong>Split or extract pages</strong>, then merge those files. Both are free. Extracted pages do not keep form fields or bookmarks. BentoPDF lets you type the page numbers next to each file.</p>
+<h3 id="size">The merged PDF is too big to send. What now?</h3>
+<p>Our app can compress it and show you the new size for free, but saving the smaller copy needs the one-time payment. BentoPDF and PDF Plain and Simple list free compression. It helps most with PDFs full of pictures.</p>
+
+<p class="small">Google, Android, Google Drive and Google Play are trademarks of Google LLC. Corrections: <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>.</p>
+
+</main>
+</body>
+</html>
