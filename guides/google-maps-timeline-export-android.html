@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>How to Export and View Google Maps Timeline on Android</title>
-<meta name="description" content="Step-by-step: export your Google Maps Timeline from an Android phone (or iPhone), what the old Takeout Semantic Location History and Records.json files are, what cannot be recovered, and ways to view your history and exported files.">
+<title>Export Google Maps Timeline on Android, or Find Missing History</title>
+<meta name="description" content="Save your Google Maps Timeline from an Android phone or iPhone, move it to a new phone, or look for history that has gone missing. Then open the JSON file, with free tools or our app.">
 <link rel="canonical" href="https://youzh0003.github.io/privacy-policy/guides/google-maps-timeline-export-android.html">
 <style>
   :root {
@@ -52,10 +52,18 @@
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Can I see Timeline on a computer?",
+   "name": "Is Google about to delete my Timeline?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Not in Google Maps. Google says <a href=\"https://support.google.com/maps/answer/14169818\">\"Timeline is not available for Maps on your computer\"<\/a>; each phone keeps its own. With an exported file you can use one of the <a href=\"https://youzh0003.github.io/privacy-policy/guides/google-maps-timeline-export-android.html#view\">browser viewers<\/a> above."
+    "text": "Google's help pages gave no new deadline when we read them on January 1, 2027. The dates people remember are from the move off Google's servers: <a href=\"https://www.techradar.com/phones/youve-got-more-time-the-great-google-maps-timeline-switch-gets-a-new-deadline-date\">June 9, 2025 for many, earlier for some<\/a>. What can still delete days now is auto-delete, a reset, or losing the phone. If a message gives you a date, open Google Maps yourself to check, and export your file."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "I cannot find \"Export Timeline data\". What now?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Look in the phone's Settings app, not in Google Maps, and search there for \"Timeline\". Then update Google Maps (Timeline needs version 11.106 or newer), check that Timeline is on, and restart the phone. One person <a href=\"https://github.com/Freika/dawarich/discussions/598\">reported<\/a> that the menu appeared after updating Google's apps and restarting. Google says Timeline is not available on Android Go devices."
    }
   },
   {
@@ -63,15 +71,31 @@
    "name": "My export has only today's trips. What now?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Open Timeline in Google Maps on the same phone and look at an older day. If older days are there, export again. If they are not, they are not on this phone: look for a <a href=\"https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid\">Timeline backup<\/a>, your old phone, or an old Takeout file."
+    "text": "Open Timeline in Google Maps on the same phone and look at an older day. If older days are there, export again and wait for \"Export complete.\" If they are not, they are not on this phone: <a href=\"https://youzh0003.github.io/privacy-policy/guides/google-maps-timeline-export-android.html#missing\">look in the other places<\/a>."
    }
   },
   {
    "@type": "Question",
-   "name": "I am changing phones. What should I do first?",
+   "name": "Can I put the exported JSON file back into Google Maps?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "On the old phone, export the file and keep a copy somewhere safe. Also turn on Google's Timeline backup: it is separate for each device, needs auto-delete off, and can take a few days to catch up. On the new phone you <a href=\"https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid\">import that backup in Google Maps<\/a>. That page describes importing a backup only, not the exported file."
+    "text": "We found no way to. Google's help describes importing a Timeline backup only, not the exported file. That is why it is worth having both."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I still get Timeline from Google Takeout?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Use the export on your phone instead. One person who tried Takeout after the move <a href=\"https://github.com/Freika/dawarich/discussions/598\">got settings but no trips<\/a>. A Takeout file you saved before the move is still worth looking for."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I see Timeline on a computer?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not in Google Maps. Google says <a href=\"https://support.google.com/maps/answer/14169818\">\"Timeline is not available for Maps on your computer\"<\/a>. With an exported file you can use one of the <a href=\"https://youzh0003.github.io/privacy-policy/guides/google-maps-timeline-export-android.html#view\">browser viewers<\/a> above."
    }
   },
   {
@@ -81,14 +105,6 @@
     "@type": "Answer",
     "text": "No. The file is read on your phone. You can check: save the file on the phone, turn on airplane mode, then import it. The app uses Google Play for the price, buying, restoring and reviews. It is closed source."
    }
-  },
-  {
-   "@type": "Question",
-   "name": "Can any app bring back Timeline history I lost?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No app can show days that are not on your phone, in a Google backup, or in a file you saved."
-   }
   }
  ]
 }
@@ -97,16 +113,14 @@
 <body>
 <main>
 
-<h1>How to export and view your Google Maps Timeline on Android</h1>
+<h1>Export your Google Maps Timeline on Android, or find it if it is missing</h1>
 
 <dl class="short">
-  <div><dt>Export:</dt> <dd>your phone's Settings app → Location → Location services → Timeline → Export Timeline data.</dd></div>
-  <div><dt>You get:</dt> <dd>one JSON file with your trips. It is data, not something to read.</dd></div>
-  <div><dt>Open it:</dt> <dd>save it on the phone and pick it in <a href="#open">our app</a> or <a href="#view">another viewer</a>.</dd></div>
-  <div><dt>Old Takeout ZIP:</dt> <dd>opens in our app if it has "Semantic Location History" files.</dd></div>
-  <div><dt>iPhone export or Records.json:</dt> <dd>not in our app; use <a href="#view">another viewer</a>.</dd></div>
-  <div><dt>Our app cannot</dt> <dd>show a map, name places from new exports, or recover lost history.</dd></div>
-  <div><dt>Cost:</dt> <dd>importing, a summary, the past seven days and up to three older days are free. One payment opens the rest.</dd></div>
+  <div><dt>Export:</dt> <dd>your phone's Settings app → Location → Location services → Timeline → Export Timeline data. You get one JSON file. <a href="#iphone">On iPhone</a> it is in Google Maps.</dd></div>
+  <div><dt>History missing:</dt> <dd>do not reset or sell any phone yet. <a href="#missing">Look in these places first</a>.</dd></div>
+  <div><dt>Told it will be deleted:</dt> <dd>export it now, then <a href="#deadline">read this</a>.</dd></div>
+  <div><dt>Changing phones:</dt> <dd><a href="#new-phone">export and turn on backup</a> on the old phone.</dd></div>
+  <div><dt>Open the file:</dt> <dd>in <a href="#view">a free viewer with a map</a>, or in <a href="#open">our Android app</a>, which has no map.</dd></div>
 </dl>
 
 <p class="small">Our app is <em>My Location Timeline &amp; History</em>; we make it and publish this page. We are not part of Google. Checked January 1, 2027.</p>
@@ -119,8 +133,37 @@
   <li>Tap <strong>Continue</strong>, choose where to save it, and tap <strong>Save</strong>.</li>
   <li>Wait for "Export complete."</li>
 </ol>
-<p>These are <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">Google's own steps</a>. Names can differ on your phone; if you cannot find the menu, search Settings for "Timeline". Google says Timeline is not available on Android Go devices.</p>
+<p>These are <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">Google's own steps</a>. Names can differ on your phone; if you cannot find the menu, <a href="#no-export">try this</a>.</p>
 <p>The file can show where you live and work. Keep a copy somewhere safe, and do not post it anywhere.</p>
+
+<h2 id="iphone">Export the file on iPhone</h2>
+<ol>
+  <li>Open <strong>Google Maps</strong> and tap your profile picture.</li>
+  <li>Tap <strong>Settings</strong> → <strong>Location &amp; Privacy</strong> → <strong>Export Timeline data</strong>.</li>
+  <li>Tap <strong>Save to Files</strong>, choose a place, and tap <strong>Save</strong>.</li>
+</ol>
+<p>These are <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DiOS">Google's iPhone steps</a>. Our app cannot open this file; <a href="#view">other viewers</a> can.</p>
+
+<h2 id="missing">Timeline is missing or empty</h2>
+<p>Timeline is now kept on each phone, not on a Google website. Check these in order:</p>
+<ol>
+  <li><strong>The right account.</strong> In Google Maps, tap your profile picture and see which account is in use. Then open <strong>Your Timeline</strong> and look at an older day.</li>
+  <li><strong>A Google backup.</strong> In <strong>Your Timeline</strong>, tap the cloud at the top right. If a phone is listed under "Your backups", <a href="#new-phone">import it</a>.</li>
+  <li><strong>Your old phone.</strong> Connect it to Wi-Fi and open Your Timeline there. If the days are there, export the file before you do anything else.</li>
+  <li><strong>A file you saved.</strong> Search your computer, Google Drive and Downloads for <code>Timeline.json</code>, <code>location-history.json</code>, <code>Records.json</code> or <code>takeout</code>.</li>
+</ol>
+<p id="lost">If it is in none of these, we know of no way to get it back. Google says deleted Timeline data <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">"will be permanently deleted and can't be recovered"</a>. A factory reset, or clearing Google Play services data, also deletes it from that phone.</p>
+<h3 id="auto-delete">Keep more from being deleted</h3>
+<p>Auto-delete removes days older than 3, 18 or 36 months. In 2023 Google <a href="https://blog.google/products/maps/updates-to-location-history-and-new-controls-coming-soon-to-maps/">announced three months as the default</a> for people who turn Timeline on. Check yours in Google Maps: Your Timeline → More → <strong>Location &amp; privacy settings</strong> → <strong>Auto-delete Timeline</strong>.</p>
+
+<h2 id="new-phone">Move Timeline to a new phone</h2>
+<ol>
+  <li>On the old phone, export the file and keep a copy somewhere else.</li>
+  <li>Still on the old phone: Google Maps → profile picture → <strong>Your Timeline</strong> → the cloud → turn on <strong>Backup</strong>. Auto-delete must be off. Each phone has its own backup, and changes can take a few days to reach it.</li>
+  <li>On the new phone, use the same Google account. Tap the cloud, choose the old phone, then <strong>More</strong> → <strong>Import</strong>.</li>
+  <li>Look at a few old days on the new phone. Only then reset the old one.</li>
+</ol>
+<p><strong>If it says your data is locked:</strong> on the phone that made the backup, open Your Timeline, tap <strong>Backup</strong> and enter your password when asked. Without that phone, Google's way forward is to <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">delete all your Timeline backups</a> and start new ones. That is permanent, so look for the old phone and saved files first.</p>
 
 <h2 id="takeout">Which file do you have?</h2>
 <table>
@@ -128,13 +171,22 @@
   <tbody>
     <tr><td><code>Timeline.json</code><span>Android export. Yours may have another name.</span></td><td>Opens</td></tr>
     <tr><td><code>2019_JANUARY.json</code>, or the Takeout <code>.zip</code><span>Old Google Takeout, "Semantic Location History". It has no time zone, so the app asks you for one.</span></td><td>Opens</td></tr>
-    <tr id="iphone"><td><code>location-history.json</code><span>iPhone export. <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DiOS">In Google Maps</a>: profile picture → Settings → Location &amp; Privacy → Export Timeline data.</span></td><td>No</td></tr>
+    <tr><td><code>location-history.json</code><span>iPhone export.</span></td><td>No</td></tr>
     <tr><td><code>Records.json</code><span>Old Google Takeout, raw location points.</span></td><td>No</td></tr>
   </tbody>
 </table>
 
-<h2 id="open">Open it with My Location Timeline &amp; History</h2>
-<p>Install the app, choose to import, and pick the file. Then browse it by day: trip times, where you stopped and for how long, wherever the file has that.</p>
+<h2 id="view">See it on a map</h2>
+<p>We did not make these. We read their own descriptions; we did not test them.</p>
+<ul>
+  <li><strong><a href="https://play.google.com/store/apps/details?id=io.github.nikkittap.timelineexporter">Timeline Exporter</a></strong> (Android app): shows the track on a map and converts it to GPX, KML, GeoJSON or CSV. Lists all four file types above. Export is free; extras for its trip videos cost once.</li>
+  <li><strong><a href="https://github.com/kurupted/google-maps-timeline-viewer">Google Maps Timeline Viewer</a></strong> (web page, free, not by Google): days on a map, also on a phone. Lists Android, iPhone and Takeout files. Place names need your own Google Maps key; the map does not.</li>
+  <li><strong><a href="https://dawarich.app/tools/timeline-visualizer/">Dawarich Timeline Visualizer</a></strong> (web page, free): a calendar and a map. Lists phone exports, Records.json and Semantic Location History. It says the file stays in your browser unless you save it to an account. Dawarich itself is a full Timeline replacement that you host yourself or pay for.</li>
+  <li><strong>Google Maps</strong>: if the history is still on your phone, you do not need a file. Tap your profile picture → <strong>Your Timeline</strong>.</li>
+</ul>
+
+<h2 id="open">Or read it day by day in our app</h2>
+<p><em>My Location Timeline &amp; History</em> is for Android only. Choose to import and pick the file. Then browse it by day: trip times, where you stopped and for how long, wherever the file has that. It can also record new days on your phone, if you allow location all the time.</p>
 
 <figure>
   <div class="shots">
@@ -146,45 +198,36 @@
 
 <h3>What it cannot do, also after paying</h3>
 <ul>
-  <li>No map. You get plain lines, where the file has a path, and a list of stops and trips.</li>
+  <li>No street map. You get plain lines, where the file has a path, and a list of stops and trips.</li>
   <li>No place names for the new Android export, because the file has none. Stops other than home and work say "Stayed here", with coordinates. Old Takeout files do have names, and the app shows them.</li>
   <li>No iPhone exports and no Records.json.</li>
-  <li>No cloud backup. Your original file is your backup.</li>
+  <li>No cloud backup. Uninstalling deletes what is in the app, so keep your original file.</li>
 </ul>
 
 <h3>What is free</h3>
 <ul>
   <li><strong>Free:</strong> importing and keeping your history, a summary of all of it, the past seven days counted back from today, and up to three older days the app picks.</li>
-  <li><strong>One payment, no subscription:</strong> opens all the remaining days and adds export to GPX or CSV. Google Play shows the price first.</li>
+  <li><strong>One payment, no subscription:</strong> opens all the remaining days and adds export to GPX or CSV. Without it, days the app records itself are deleted after 90 days; imported days are not. Google Play shows the price first.</li>
 </ul>
 <p>So if your whole file is old, you can open up to three days of it for free. That is enough to check that your file works before you pay. No account, no ads.</p>
 <p><a class="button" href="https://play.google.com/store/apps/details?id=com.yzy.locationtimelineprivate&amp;utm_source=website&amp;utm_medium=web&amp;utm_campaign=timeline_guide&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dtimeline_guide">Get it on Google Play</a></p>
 <p class="small"><a href="../location-timeline-private.html">Privacy policy</a> · If a file will not import, send the error message to <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>, not the file.</p>
 
-<h2 id="view">Other ways to open it</h2>
-<p>If you want a map, or have an iPhone export or Records.json, start here. We read their own descriptions; we did not test them.</p>
-<ul>
-  <li><strong><a href="https://play.google.com/store/apps/details?id=io.github.nikkittap.timelineexporter">Timeline Exporter</a></strong> (Android app): shows the track on a map and converts it to GPX, KML, GeoJSON or CSV. Lists all four file types above. Export is free; extras for its trip videos cost once.</li>
-  <li><strong><a href="https://github.com/kurupted/google-maps-timeline-viewer">Google Maps Timeline Viewer</a></strong> (web page, free, not by Google): days on a map, also on a phone. Lists Android, iPhone and Takeout files. Place names need your own Google Maps key.</li>
-  <li><strong><a href="https://dawarich.app/tools/timeline-visualizer/">Dawarich Timeline Visualizer</a></strong> (web page, free): a calendar and a map. Lists phone exports, Records.json and Semantic Location History. It says the file stays in your browser unless you save it to an account. Dawarich itself is a full Timeline replacement that you host yourself or pay for.</li>
-  <li><strong>Google Maps</strong>: if the history is still on your phone, you do not need a file. Tap your profile picture → <strong>Your Timeline</strong>.</li>
-</ul>
-
-<h2 id="lost">What cannot be recovered</h2>
-<p>Google says deleted Timeline data <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">"will be permanently deleted and can't be recovered"</a>. A factory reset, or clearing Google Play services data, also deletes it from that phone. Auto-delete removes data older than 3, 18 or 36 months, if it is on. What can still help is a Google backup, another phone that has it, or a file you saved.</p>
-
 <h2 id="questions">Questions</h2>
-<h3 id="why">Can I see Timeline on a computer?</h3>
-<p>Not in Google Maps. Google says <a href="https://support.google.com/maps/answer/14169818">"Timeline is not available for Maps on your computer"</a>; each phone keeps its own. With an exported file you can use one of the <a href="#view">browser viewers</a> above.</p>
+<h3 id="deadline">Is Google about to delete my Timeline?</h3>
+<p>Google's help pages gave no new deadline when we read them on January 1, 2027. The dates people remember are from the move off Google's servers: <a href="https://www.techradar.com/phones/youve-got-more-time-the-great-google-maps-timeline-switch-gets-a-new-deadline-date">June 9, 2025 for many, earlier for some</a>. What can still delete days now is auto-delete, a reset, or losing the phone. If a message gives you a date, open Google Maps yourself to check, and export your file.</p>
+<h3 id="no-export">I cannot find "Export Timeline data". What now?</h3>
+<p>Look in the phone's Settings app, not in Google Maps, and search there for "Timeline". Then update Google Maps (Timeline needs version 11.106 or newer), check that Timeline is on, and restart the phone. One person <a href="https://github.com/Freika/dawarich/discussions/598">reported</a> that the menu appeared after updating Google's apps and restarting. Google says Timeline is not available on Android Go devices.</p>
 <h3 id="today">My export has only today's trips. What now?</h3>
-<p>Open Timeline in Google Maps on the same phone and look at an older day. If older days are there, export again. If they are not, they are not on this phone: look for a <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">Timeline backup</a>, your old phone, or an old Takeout file.</p>
-<h3 id="new-phone">I am changing phones. What should I do first?</h3>
-<p>On the old phone, export the file and keep a copy somewhere safe. Also turn on Google's Timeline backup: it is separate for each device, needs auto-delete off, and can take a few days to catch up. On the new phone you <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">import that backup in Google Maps</a>. That page describes importing a backup only, not the exported file.</p>
+<p>Open Timeline in Google Maps on the same phone and look at an older day. If older days are there, export again and wait for "Export complete." If they are not, they are not on this phone: <a href="#missing">look in the other places</a>.</p>
+<h3 id="put-back">Can I put the exported JSON file back into Google Maps?</h3>
+<p>We found no way to. Google's help describes importing a Timeline backup only, not the exported file. That is why it is worth having both.</p>
+<h3 id="still-takeout">Can I still get Timeline from Google Takeout?</h3>
+<p>Use the export on your phone instead. One person who tried Takeout after the move <a href="https://github.com/Freika/dawarich/discussions/598">got settings but no trips</a>. A Takeout file you saved before the move is still worth looking for.</p>
+<h3 id="why">Can I see Timeline on a computer?</h3>
+<p>Not in Google Maps. Google says <a href="https://support.google.com/maps/answer/14169818">"Timeline is not available for Maps on your computer"</a>. With an exported file you can use one of the <a href="#view">browser viewers</a> above.</p>
 <h3 id="upload">Is my file uploaded when I open it in My Location Timeline &amp; History?</h3>
 <p>No. The file is read on your phone. You can check: save the file on the phone, turn on airplane mode, then import it. The app uses Google Play for the price, buying, restoring and reviews. It is closed source.</p>
-<h3 id="recover">Can any app bring back Timeline history I lost?</h3>
-<p>No app can show days that are not on your phone, in a Google backup, or in a file you saved.</p>
-
 <p class="small" id="sources">Google's help pages are the authority if a menu has changed: <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DAndroid">Android</a>, <a href="https://support.google.com/maps/answer/6258979?co=GENIE.Platform%3DiOS">iPhone</a>, <a href="https://support.google.com/maps/answer/14169818">computer</a>. Google Maps and Timeline are trademarks of Google LLC. Corrections: <a href="mailto:yzyapps99@gmail.com">yzyapps99@gmail.com</a>.</p>
 
 </main>
